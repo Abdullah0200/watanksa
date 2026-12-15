@@ -1,0 +1,887 @@
+<title>وطني السعودية</title>
+<meta name="claude:search" content="موقع عربي عن المملكة العربية السعودية: تاريخها منذ الدولة السعودية الأولى حتى رؤية 2030، وتراثها، وقادتها، وتعابير الحب والامتنان والفخر والولاء، ومقولات وطنية وعهد ولاء تفاعلي. تصميم أخضر وذهبي فخم. يصلح مشروعاً مدرسياً بلغة HTML أو صفحة احتفاء بالوطن.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600;700&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+<style>
+/* Layout concept: dark-green night with gold. Right-aligned RTL editorial flow; the hero is anchored by a gold eight-point star that holds the Kingdom's live age. */
+:root{
+  --ink:#04201a;
+  --ink-2:#072c23;
+  --green:#0a4a37;
+  --green-2:#0f6b4d;
+  --gold:#d8b66c;
+  --gold-hi:#f3d994;
+  --paper:#f3eee2;
+  --mute:#a9bbb0;
+  --line:rgba(216,182,108,.24);
+  --f-display:'Reem Kufi','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif;
+  --f-quote:'Amiri','Traditional Arabic','Times New Roman',serif;
+  --f-body:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23d8b66c' stroke-opacity='.14' stroke-width='1'%3E%3Crect x='18' y='18' width='36' height='36'/%3E%3Crect x='18' y='18' width='36' height='36' transform='rotate(45 36 36)'/%3E%3C/g%3E%3C/svg%3E");
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;direction:rtl;background:var(--ink);color:var(--paper);
+  font:400 1.05rem/1.95 var(--f-body);-webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--ink)}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+.wrap{
+  width:100%;max-width:1160px;margin-inline:auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+section{padding-block:clamp(60px,9vw,116px)}
+.gold-text{
+  background:linear-gradient(100deg,var(--gold-hi),var(--gold) 45%,#b78e3f);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.kicker{font:600 .95rem var(--f-body);color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.kicker::after{content:"";height:1px;width:56px;background:var(--gold);opacity:.6}
+h2{
+  font:700 clamp(2rem,5.2vw,3.5rem)/1.3 var(--f-display);margin-bottom:18px;text-wrap:balance;color:var(--paper);
+}
+.lead{max-width:62ch;color:var(--mute);font-size:1.12rem}
+
+/* progress + nav */
+.progress{position:fixed;top:env(safe-area-inset-top,0px);right:0;left:0;height:3px;z-index:45;background:linear-gradient(90deg,var(--gold),var(--gold-hi));transform:scaleX(0);transform-origin:right}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(4,32,26,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;min-height:58px}
+.nav .wrap::-webkit-scrollbar{display:none}
+.brand{font:700 1.3rem var(--f-display);color:var(--gold);text-decoration:none;flex:none}
+.nav a.l{font-size:.98rem;text-decoration:none;color:var(--mute);padding-block:6px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;flex:none}
+.nav a.l:hover,.nav a.l:focus-visible{color:var(--paper);border-color:var(--gold);outline:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(900px 520px at 15% 20%,rgba(15,107,77,.55),transparent 70%),radial-gradient(700px 480px at 90% 90%,rgba(216,182,108,.12),transparent 70%),linear-gradient(180deg,var(--ink-2),var(--ink));
+  padding-block:clamp(48px,8vw,100px);
+}
+.hero::before{content:"";position:absolute;inset:0;background-image:var(--pattern);opacity:.9;-webkit-mask-image:linear-gradient(90deg,#000,transparent 70%);mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.bism{font:400 1.7rem var(--f-quote);color:var(--gold);margin-bottom:10px}
+.hero h1{font:700 clamp(2.5rem,8.2vw,5.9rem)/1.2 var(--f-display);margin-bottom:22px;text-wrap:balance}
+.hero p.sub{font:400 clamp(1.3rem,2.6vw,1.75rem)/1.9 var(--f-quote);max-width:30ch;color:var(--paper);margin-bottom:34px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  font:600 1rem var(--f-body);text-decoration:none;padding:.85rem 1.7rem;border-radius:999px;border:1px solid var(--gold);color:var(--gold);cursor:pointer;background:transparent;transition:background .2s,color .2s,transform .2s;
+}
+.btn:hover{background:rgba(216,182,108,.12)}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.solid:hover{background:var(--gold-hi)}
+.btn:focus-visible,.tab:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.star-wrap{--s:min(84vw,400px);position:relative;width:var(--s);height:var(--s);justify-self:center;max-width:100%}
+.star-wrap svg{width:100%;height:100%;display:block;animation:spin 90s linear infinite}
+.age{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:0}
+.age .n{font:700 calc(var(--s)*.22)/1 var(--f-display);font-variant-numeric:tabular-nums}
+.age .u{font:600 calc(var(--s)*.058) var(--f-body);color:var(--paper);margin-top:calc(var(--s)*.015)}
+.age .d{font:400 calc(var(--s)*.04) var(--f-body);color:var(--mute);margin-top:calc(var(--s)*.02)}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.rise.d1{animation-delay:.12s}.rise.d2{animation-delay:.24s}.rise.d3{animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* about */
+#about{background:var(--ink)}
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.about-grid p+p{margin-top:16px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.fact{background:var(--ink-2);padding:26px 20px}
+.fact .num{font:700 clamp(2rem,4.5vw,2.9rem)/1.1 var(--f-display);font-variant-numeric:tabular-nums;color:var(--gold)}
+.fact .num small{font:500 1rem var(--f-body);color:var(--paper);margin-inline-start:6px}
+.fact .lb{color:var(--mute);font-size:.95rem;margin-top:6px;line-height:1.6}
+.regions{margin-top:44px}
+.regions h3{font:600 1.15rem var(--f-body);color:var(--gold);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.chips li{border:1px solid var(--line);padding:.35rem 1.05rem;border-radius:999px;font-size:.98rem;background:rgba(255,255,255,.02);transition:border-color .2s,color .2s}
+.chips li:hover{border-color:var(--gold);color:var(--gold-hi)}
+
+/* history */
+#history{background:var(--ink-2);background-image:var(--pattern)}
+.timeline{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:34px}
+.timeline li{display:grid;grid-template-columns:116px 1fr;gap:0 30px}
+.timeline .yr{font:700 clamp(1.5rem,3.4vw,2.3rem)/1.2 var(--f-display);color:var(--gold);font-variant-numeric:tabular-nums}
+.timeline .bd{position:relative;border-inline-start:1px solid var(--line);padding-inline-start:30px;padding-bottom:8px;min-width:0}
+.timeline .bd::before{content:"";position:absolute;inset-inline-start:-6px;top:.7em;width:11px;height:11px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 0 4px var(--ink-2)}
+.timeline h3{font:600 1.28rem var(--f-body);color:var(--paper);margin-bottom:4px}
+.timeline p{color:var(--mute);max-width:60ch}
+.timeline li.big .yr{color:var(--gold-hi)}
+.timeline li.big h3{color:var(--gold-hi);font-size:1.45rem}
+
+/* heritage */
+.haramain{margin:44px 0 28px;padding:30px clamp(20px,4vw,44px);border:1px solid var(--line);background:linear-gradient(120deg,rgba(15,107,77,.35),rgba(4,32,26,.2))}
+.haramain p{font:400 clamp(1.3rem,2.6vw,1.75rem)/1.9 var(--f-quote);max-width:46ch}
+.haramain strong{color:var(--gold-hi);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{position:relative;border:1px solid var(--line);padding:24px 22px 26px;background:var(--ink-2);overflow:hidden;min-width:0;transition:border-color .25s,transform .25s}
+.card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.card .y{font:700 3.2rem/1 var(--f-display);color:var(--gold);opacity:.9;font-variant-numeric:tabular-nums}
+.card h3{font:600 1.15rem var(--f-body);margin:14px 0 6px}
+.card p{font-size:.97rem;color:var(--mute);line-height:1.8}
+#heritage{background:var(--ink)}
+
+/* hero dunes */
+.hero{padding-bottom:clamp(120px,15vw,190px)}
+.dunes{position:absolute;inset-inline:0;bottom:-1px;width:100%;height:clamp(70px,11vw,130px);display:block;pointer-events:none}
+
+/* gallery */
+#gallery{background:linear-gradient(180deg,var(--ink-2),var(--ink))}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+figure.ph{margin:0;border:1px solid var(--line);background:var(--ink);overflow:hidden;min-width:0}
+figure.ph svg{display:block;width:100%;height:auto;aspect-ratio:4/3;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+figure.ph:hover svg{transform:scale(1.05)}
+figure.ph figcaption{padding:16px 20px 18px;border-top:1px solid var(--line);color:var(--mute);font-size:.97rem;line-height:1.7;position:relative;background:var(--ink)}
+figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--gold-hi)}
+
+/* date bar */
+.datebar{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px;padding:.45rem 1.15rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;color:var(--mute);background:rgba(4,32,26,.5)}
+.datebar[hidden]{display:none}
+.datebar i{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);display:block}
+.datebar span:first-child{color:var(--gold-hi)}
+
+/* sadu strip */
+.sadu{height:32px;background:#04150f;border-block:1px solid var(--line);overflow:hidden}
+.sadu svg{display:block;width:100%;height:100%}
+
+/* countdown */
+#days{background:linear-gradient(120deg,var(--green),var(--ink-2) 80%)}
+.cds{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+.cd-card{border:1px solid var(--line);background:rgba(4,32,26,.55);padding:28px clamp(18px,3vw,34px) 32px;min-width:0}
+.cd-card h3{font:700 1.8rem var(--f-display);color:var(--gold-hi)}
+.cd-card .dt{color:var(--mute);font-size:.95rem;margin:2px 0 22px}
+.units{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+.units[hidden]{display:none}
+.units div{border-top:2px solid var(--gold);padding-top:10px;min-width:0}
+.units b{display:block;font:700 clamp(1.8rem,5vw,2.9rem)/1.1 var(--f-display);font-variant-numeric:tabular-nums;color:var(--paper)}
+.units span{font-size:.85rem;color:var(--mute)}
+.cd-today{font:400 1.7rem/1.8 var(--f-quote);color:var(--gold-hi)}
+.cd-today[hidden]{display:none}
+
+/* living heritage */
+#living{background:var(--ink);background-image:var(--pattern)}
+.live-head{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.live-head>div{flex:1 1 380px;min-width:0}
+.dallah{width:clamp(120px,18vw,180px);height:auto;flex:none}
+.steam path{animation:steam 3.2s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:.5s}
+.steam path:nth-child(3){animation-delay:1s}
+@keyframes steam{0%{opacity:0;transform:translateY(10px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-14px)}}
+.flips{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.flip{perspective:1100px;height:310px;cursor:pointer;outline:none;min-width:0;-webkit-tap-highlight-color:transparent}
+.flip .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;padding:22px;border:1px solid var(--line);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .f{background:var(--ink-2);display:flex;flex-direction:column;justify-content:space-between}
+.flip .f .y{font:700 2.8rem/1 var(--f-display);color:var(--gold);font-variant-numeric:tabular-nums}
+.flip .f h3{font:700 1.7rem/1.3 var(--f-display);color:var(--paper)}
+.flip .f small{color:var(--mute);font-size:.85rem}
+.flip .f{gap:8px}
+.flip .f .y{font-size:2.4rem}
+.flip .f h3{font-size:1.5rem}
+.flip .f p{font-size:.95rem;line-height:1.75;color:var(--mute);margin:0}
+.yl{font-size:.8rem;color:var(--mute);margin-top:2px}
+.flip .b{padding:0;overflow:hidden;background:var(--ink-2);transform:rotateY(180deg)}
+.flip .b svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.flip .b .cap{position:absolute;inset-inline:0;bottom:0;padding:44px 20px 14px;background:linear-gradient(0deg,rgba(4,21,15,.94),rgba(4,21,15,0));font:700 1.4rem var(--f-display);color:var(--gold-hi)}
+.flip:hover .f,.flip:focus-visible .f{border-color:var(--gold)}
+.flip:focus-visible{outline:2px solid var(--gold-hi);outline-offset:4px}
+
+/* leaders */
+#leaders{background:var(--ink-2)}
+.kings{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.kings li{background:var(--ink-2);padding:24px 22px;min-width:0}
+.kings li:first-child{background:linear-gradient(135deg,var(--green),var(--ink-2))}
+.kings b{display:block;font:600 1.12rem/1.6 var(--f-body)}
+.kings span{font:700 1.3rem var(--f-display);color:var(--gold);font-variant-numeric:tabular-nums}
+.kings em{display:block;font-style:normal;color:var(--mute);font-size:.9rem;margin-top:2px}
+.pray{margin-top:24px;color:var(--mute);font:400 1.25rem var(--f-quote)}
+
+/* vision */
+#vision{background:var(--ink);background-image:var(--pattern)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.pillar{padding:30px 26px;border-top:3px solid var(--gold);background:linear-gradient(180deg,rgba(15,107,77,.4),rgba(4,32,26,.1))}
+.pillar h3{font:700 1.8rem var(--f-display);color:var(--gold-hi);margin-bottom:10px}
+.pillar p{color:var(--paper);opacity:.88}
+.vision-note{margin-top:30px;color:var(--mute)}
+
+/* feelings */
+#feelings{background:linear-gradient(160deg,var(--green) 0%,var(--ink-2) 70%)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tab{font:600 1.05rem var(--f-body);padding:.7rem 1.7rem;border-radius:999px;border:1px solid var(--line);background:rgba(4,32,26,.4);color:var(--paper);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tab:hover{border-color:var(--gold)}
+.tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.panel{margin-top:38px;display:grid;grid-template-columns:auto 1fr;gap:20px clamp(24px,5vw,70px);align-items:center}
+.panel[hidden]{display:none}
+.panel .word{font:700 clamp(3.6rem,12vw,8.4rem)/1.1 var(--f-display)}
+.panel p{font:400 clamp(1.3rem,2.4vw,1.7rem)/2.05 var(--f-quote);max-width:36ch;animation:rise .6s both}
+
+/* quotes */
+#quotes{background:var(--ink)}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 34px;margin-top:44px}
+.q{margin:0;padding:22px 0 0;border-top:2px solid var(--gold);font:400 1.5rem/1.95 var(--f-quote);min-width:0}
+.q cite{display:block;font:500 .92rem var(--f-body);color:var(--gold);margin-top:14px;font-style:normal}
+.q.feature{grid-column:span 2;font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.75;color:var(--gold-hi)}
+
+/* pledge */
+#pledge{background:linear-gradient(200deg,var(--green) 0%,var(--ink-2) 75%)}
+.pledge-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.oath{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px;counter-reset:o}
+.oath li{counter-increment:o;display:grid;grid-template-columns:44px 1fr;align-items:baseline;font:400 1.35rem/1.8 var(--f-quote)}
+.oath li::before{content:counter(o);font:700 1.1rem var(--f-display);color:var(--gold);text-align:center}
+.vow{text-align:center;padding:36px 24px;border:1px solid var(--line);background:rgba(4,32,26,.55)}
+.vow .btn{font-size:1.2rem;padding:1rem 2.4rem}
+#vow-msg{font:400 1.45rem/1.9 var(--f-quote);color:var(--gold-hi);margin-top:24px;min-height:3.8em}
+.vow .cnt{color:var(--mute);font-size:.95rem;margin-top:8px}
+.spark{position:fixed;width:9px;height:9px;background:var(--gold-hi);transform:rotate(45deg);pointer-events:none;z-index:60}
+
+/* footer */
+footer{background:var(--ink);border-top:1px solid var(--line);padding-block:64px 52px;text-align:center}
+footer .big{font:700 clamp(2rem,7vw,4.4rem)/1.3 var(--f-display);margin-bottom:14px}
+footer p{color:var(--mute);font-size:.98rem}
+footer .author{margin-top:26px;font:500 1.15rem var(--f-body);color:var(--paper)}
+footer .author strong{font:700 1.5rem var(--f-display);margin-inline-start:6px}
+footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
+
+@media (max-width:900px){
+  .hero .wrap,.about-grid,.pledge-grid,.cds{grid-template-columns:1fr}
+  .flips{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .pillars{grid-template-columns:1fr}
+  .qgrid{grid-template-columns:1fr 1fr}
+  .panel{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:1rem}
+  .cards,.qgrid,.gallery,.flips{grid-template-columns:1fr}
+  .q.feature{grid-column:auto}
+  .timeline li{grid-template-columns:78px 1fr;}
+  .timeline .bd{padding-inline-start:22px}
+  .facts{grid-template-columns:1fr 1fr}
+  .nav .wrap{gap:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise,.star-wrap svg,.panel p{animation:none}
+  .card,.btn,.chips li,figure.ph svg,.flip .in{transition:none}
+  .steam path{animation:none;opacity:.5}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- نقش السدو: ألوان الصوف المنسوج على الطراز البدوي -->
+    <pattern id="sadu" width="30" height="30" patternUnits="userSpaceOnUse">
+      <rect width="30" height="30" fill="#04150f"/>
+      <path d="M15 3 L27 15 L15 27 L3 15Z" fill="#d8b66c"/>
+      <path d="M15 9 L21 15 L15 21 L9 15Z" fill="#9a2f2f"/>
+      <path d="M15 13 L17 15 L15 17 L13 15Z" fill="#f3eee2"/>
+      <path d="M0 11 L4 15 L0 19Z M30 11 L26 15 L30 19Z" fill="#f3eee2" opacity=".8"/>
+      <rect x="0" y="0" width="30" height="2" fill="#9a2f2f"/>
+      <rect x="0" y="28" width="30" height="2" fill="#9a2f2f"/>
+    </pattern>
+  </defs>
+</svg>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">وطني السعودية</a>
+    <a class="l" href="#about">عن الوطن</a>
+    <a class="l" href="#days">العدّاد</a>
+    <a class="l" href="#history">التاريخ</a>
+    <a class="l" href="#heritage">التراث</a>
+    <a class="l" href="#gallery">المعرض</a>
+    <a class="l" href="#living">تراث حيّ</a>
+    <a class="l" href="#leaders">القادة</a>
+    <a class="l" href="#vision">الرؤية</a>
+    <a class="l" href="#feelings">مشاعرنا</a>
+    <a class="l" href="#quotes">المقولات</a>
+    <a class="l" href="#pledge">العهد</a>
+  </div>
+</header>
+
+<main lang="ar" dir="rtl" id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="datebar rise" id="datebar" hidden></div>
+      <div class="bism rise">بسم الله الرحمن الرحيم</div>
+      <h1 class="gold-text rise d1">المملكة العربية السعودية</h1>
+      <p class="sub rise d2">وطنٌ نحبّه، وتاريخٌ نفخر به، وعهدٌ نجدّده كل يوم.</p>
+      <div class="btns rise d3">
+        <a class="btn solid" href="#history">ابدأ الرحلة</a>
+        <a class="btn" href="#pledge">عهد الولاء</a>
+      </div>
+    </div>
+    <div class="star-wrap rise d2" role="img" aria-label="عمر المملكة منذ التوحيد">
+      <svg viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldline" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f3d994"/><stop offset=".5" stop-color="#d8b66c"/><stop offset="1" stop-color="#a97f35"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#goldline)" stroke-width="1.6">
+          <rect x="50" y="50" width="200" height="200"/>
+          <rect x="50" y="50" width="200" height="200" transform="rotate(45 150 150)"/>
+          <rect x="76" y="76" width="148" height="148" stroke-opacity=".55"/>
+          <rect x="76" y="76" width="148" height="148" transform="rotate(45 150 150)" stroke-opacity=".55"/>
+          <circle cx="150" cy="150" r="86" stroke-width="1"/>
+        </g>
+      </svg>
+      <div class="age">
+        <div class="n gold-text" id="age-years">94</div>
+        <div class="u">عامًا من العزّ والتوحيد</div>
+        <div class="d" id="age-days">منذ 23 سبتمبر 1932</div>
+      </div>
+    </div>
+  </div>
+  <svg class="dunes" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 62 C200 14 360 92 600 52 C820 16 980 84 1180 48 C1300 28 1380 50 1440 34 V120 H0Z" fill="#0a4a37" opacity=".55"/>
+    <path d="M0 84 C190 46 340 108 560 80 C800 50 960 108 1160 76 C1290 58 1380 80 1440 68 V120 H0Z" fill="#04201a"/>
+  </svg>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="kicker">عن الوطن</div>
+    <div class="about-grid">
+      <div>
+        <h2>أرضٌ في قلب العالم العربي</h2>
+        <p class="lead">تشغل المملكة العربية السعودية الجزء الأكبر من شبه الجزيرة العربية، ويحدّها البحر الأحمر غربًا والخليج العربي شرقًا. عاصمتها الرياض، ولغتها العربية، ودينها الإسلام، وعملتها الريال.</p>
+        <p class="lead">هي موطن الحرمين الشريفين، ومهبط الوحي، وقبلة أكثر من مليار مسلم. وفيها اجتمعت قداسة المكان، وعراقة التاريخ، وطموح المستقبل.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="num"><span data-count="13">13</span></div><div class="lb">منطقة إدارية</div></div>
+        <div class="fact"><div class="num"><span data-count="2.15" data-dec="2">2.15</span><small>مليون كم²</small></div><div class="lb">مساحة المملكة التقريبية</div></div>
+        <div class="fact"><div class="num"><span data-count="32.2" data-dec="1">32.2</span><small>مليون</small></div><div class="lb">عدد السكان حسب تعداد 2022</div></div>
+        <div class="fact"><div class="num"><span data-count="2">2</span></div><div class="lb">الحرمان الشريفان: مكة المكرمة والمدينة المنورة</div></div>
+      </div>
+    </div>
+    <div class="regions">
+      <h3>مناطق المملكة الثلاث عشرة</h3>
+      <ul class="chips">
+        <li>الرياض</li><li>مكة المكرمة</li><li>المدينة المنورة</li><li>القصيم</li><li>المنطقة الشرقية</li><li>عسير</li><li>تبوك</li><li>حائل</li><li>الحدود الشمالية</li><li>جازان</li><li>نجران</li><li>الباحة</li><li>الجوف</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="days">
+  <div class="wrap">
+    <div class="kicker">العدّاد</div>
+    <h2>كم باقي على فرحتنا؟</h2>
+    <p class="lead" style="color:var(--paper);opacity:.8">عدّادان حيّان يحسبان الوقت المتبقي على يومين نعتزّ بهما، ويتحدّثان تلقائياً كل ثانية.</p>
+    <div class="cds">
+      <div class="cd-card cd" data-m="8" data-d="23">
+        <h3>اليوم الوطني</h3>
+        <div class="dt">23 سبتمبر، ذكرى توحيد المملكة</div>
+        <div class="units">
+          <div><b data-u="d">281</b><span>يوم</span></div>
+          <div><b data-u="h">08</b><span>ساعة</span></div>
+          <div><b data-u="m">00</b><span>دقيقة</span></div>
+          <div><b data-u="s">00</b><span>ثانية</span></div>
+        </div>
+        <p class="cd-today" hidden>اليوم هو يوم الوطن! كل عام والمملكة بخير.</p>
+      </div>
+      <div class="cd-card cd" data-m="1" data-d="22">
+        <h3>يوم التأسيس</h3>
+        <div class="dt">22 فبراير، ذكرى تأسيس الدولة السعودية الأولى</div>
+        <div class="units">
+          <div><b data-u="d">68</b><span>يوم</span></div>
+          <div><b data-u="h">08</b><span>ساعة</span></div>
+          <div><b data-u="m">00</b><span>دقيقة</span></div>
+          <div><b data-u="s">00</b><span>ثانية</span></div>
+        </div>
+        <p class="cd-today" hidden>اليوم هو يوم التأسيس! يوم بدينا.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sadu" aria-hidden="true"><svg width="100%" height="30"><rect width="100%" height="30" fill="url(#sadu)"/></svg></div>
+
+<section id="history">
+  <div class="wrap">
+    <div class="kicker">التاريخ</div>
+    <h2>من الدرعية إلى اليوم</h2>
+    <p class="lead">قصة وطنٍ بُني على الإيمان والوحدة والصبر، وتعاقب على صناعته قادةٌ ورجالٌ آمنوا بأن هذه الأرض تستحق أن تكون وطنًا واحدًا.</p>
+    <ol class="timeline">
+      <li class="big">
+        <div class="yr">1727م</div>
+        <div class="bd"><h3>تأسيس الدولة السعودية الأولى</h3><p>أسّسها الإمام محمد بن سعود في الدرعية. ونحتفي بهذه الذكرى كل عام في «يوم التأسيس»، الثاني والعشرين من فبراير.</p></div>
+      </li>
+      <li>
+        <div class="yr">1824م</div>
+        <div class="bd"><h3>قيام الدولة السعودية الثانية</h3><p>أعاد الإمام تركي بن عبدالله بناء الدولة واتخذ الرياض عاصمةً لها، لتستمر الراية مرفوعة بعد ما مرّ بالبلاد من محن.</p></div>
+      </li>
+      <li>
+        <div class="yr">1902م</div>
+        <div class="bd"><h3>استعادة الرياض</h3><p>انطلق الملك عبدالعزيز في رحلة التوحيد، وبدأها باستعادة الرياض في الخامس من شوال عام 1319هـ.</p></div>
+      </li>
+      <li class="big">
+        <div class="yr">1932م</div>
+        <div class="bd"><h3>إعلان توحيد المملكة العربية السعودية</h3><p>بعد نحو ثلاثين عامًا من الجهاد والبناء، أعلن الملك عبدالعزيز توحيد البلاد باسم المملكة العربية السعودية في 23 سبتمبر، وهو اليوم الوطني.</p></div>
+      </li>
+      <li>
+        <div class="yr">1938م</div>
+        <div class="bd"><h3>اكتشاف النفط بكميات تجارية</h3><p>جاء الخير من باطن الأرض عبر بئر الدمام رقم 7، لتبدأ مرحلة جديدة من التنمية والبناء.</p></div>
+      </li>
+      <li class="big">
+        <div class="yr">2016م</div>
+        <div class="bd"><h3>إطلاق رؤية السعودية 2030</h3><p>خطة طموحة لمستقبل وطنٍ حيوي واقتصادٍ مزدهر، يشارك في صنعها كل مواطن.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="heritage">
+  <div class="wrap">
+    <div class="kicker">التراث والمكانة</div>
+    <h2>كنوزٌ يعرفها العالم</h2>
+    <div class="haramain">
+      <p>في أرضنا <strong>المسجد الحرام</strong> في مكة المكرمة و<strong>المسجد النبوي</strong> في المدينة المنورة، تهوي إليهما أفئدة المسلمين من كل مكان. وشرفٌ لهذا الوطن أن يخدم ضيوف الرحمن.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="y">2008</div><div class="yl">سنة التسجيل في اليونسكو</div><h3>الحِجر (مدائن صالح)</h3><p>أول موقع سعودي يُسجَّل في قائمة التراث العالمي لليونسكو.</p></article>
+      <article class="card"><div class="y">2010</div><div class="yl">سنة التسجيل في اليونسكو</div><h3>حي الطريف في الدرعية</h3><p>مهد الدولة السعودية الأولى، وشاهدٌ على بداية القصة.</p></article>
+      <article class="card"><div class="y">2014</div><div class="yl">سنة التسجيل في اليونسكو</div><h3>جدة التاريخية</h3><p>بيوتها الحجازية العريقة ورواشينها تحكي عن بوابة الحرمين.</p></article>
+      <article class="card"><div class="y">2018</div><div class="yl">سنة التسجيل في اليونسكو</div><h3>واحة الأحساء</h3><p>من أكبر واحات النخيل في العالم، وأرضٌ عُرفت بالخير منذ القدم.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="kicker">المعرض</div>
+    <h2>لوحات من الوطن</h2>
+    <p class="lead">أربع لوحات رسمتها بالكود (SVG) داخل الصفحة نفسها، تعبّر عن جمال المملكة بين الصحراء والتاريخ والمدن والبحر.</p>
+    <div class="gallery">
+
+      <figure class="ph">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="كثبان رملية ونخلة عند الغروب">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#072c23"/><stop offset=".55" stop-color="#0f6b4d"/><stop offset="1" stop-color="#d8b66c"/></linearGradient></defs>
+          <rect width="400" height="300" fill="url(#g1)"/>
+          <g fill="#f3eee2" opacity=".6"><circle cx="40" cy="34" r="1.3"/><circle cx="120" cy="58" r="1"/><circle cx="210" cy="26" r="1.4"/><circle cx="330" cy="44" r="1.1"/><circle cx="372" cy="90" r="1"/><circle cx="70" cy="96" r="1"/></g>
+          <circle cx="292" cy="180" r="42" fill="#f3d994" opacity=".93"/>
+          <path d="M0 226 C70 186 140 216 220 197 C290 181 350 205 400 189 L400 300 L0 300Z" fill="#0b3a2d"/>
+          <path d="M0 260 C90 228 170 252 250 234 C320 220 365 240 400 230 L400 300 L0 300Z" fill="#06261d"/>
+          <g stroke="#04150f" fill="none" stroke-linecap="round">
+            <path d="M88 252 C92 216 86 182 96 148" stroke-width="6"/>
+            <path d="M96 148 C74 130 52 134 34 152" stroke-width="4"/>
+            <path d="M96 148 C82 122 62 114 44 118" stroke-width="4"/>
+            <path d="M96 148 C100 120 118 106 138 106" stroke-width="4"/>
+            <path d="M96 148 C118 130 140 132 158 148" stroke-width="4"/>
+            <path d="M96 148 C92 126 96 110 100 100" stroke-width="4"/>
+          </g>
+        </svg>
+        <figcaption><b>الصحراء والنخيل</b>كرم الأرض وصبر أهلها.</figcaption>
+      </figure>
+
+      <figure class="ph">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="رسم توضيحي لقلعة طينية على الطراز النجدي">
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04201a"/><stop offset=".6" stop-color="#0a4a37"/><stop offset="1" stop-color="#0f6b4d"/></linearGradient></defs>
+          <rect width="400" height="300" fill="url(#g2)"/>
+          <g fill="#f3eee2" opacity=".6"><circle cx="50" cy="40" r="1.2"/><circle cx="140" cy="70" r="1"/><circle cx="240" cy="30" r="1.3"/><circle cx="380" cy="120" r="1"/></g>
+          <circle cx="326" cy="66" r="18" fill="#f3d994" opacity=".92"/>
+          <circle cx="334" cy="62" r="16" fill="#0a3a2d"/>
+          <g fill="#b58f4a">
+            <rect x="40" y="190" width="320" height="72"/>
+            <rect x="52" y="130" width="56" height="132"/>
+            <rect x="292" y="140" width="56" height="122"/>
+            <rect x="165" y="104" width="70" height="158"/>
+            <path d="M52 130 l7 -10 l7 10 l7 -10 l7 10 l7 -10 l7 10 l7 -10 l7 10z"/>
+            <path d="M292 140 l7 -10 l7 10 l7 -10 l7 10 l7 -10 l7 10 l7 -10 l7 10z"/>
+            <path d="M165 104 l7 -10 l7 10 l7 -10 l7 10 l7 -10 l7 10 l7 -10 l7 10 l7 -10 l7 10z"/>
+            <path d="M108 190 l7 -9 l7 9 l7 -9 l7 9 l7 -9 l7 9 l7 -9 l7 9z"/>
+            <path d="M235 190 l7 -9 l7 9 l7 -9 l7 9 l7 -9 l7 9 l7 -9 l7 9z"/>
+          </g>
+          <g fill="#04201a">
+            <path d="M74 166 l6 -12 l6 12z"/><path d="M74 204 l6 -12 l6 12z"/>
+            <path d="M314 176 l6 -12 l6 12z"/><path d="M314 214 l6 -12 l6 12z"/>
+            <path d="M193 134 l7 -14 l7 14z"/><path d="M193 180 l7 -14 l7 14z"/>
+            <path d="M185 262 v-30 a15 15 0 0 1 30 0 v30z"/>
+            <rect x="128" y="214" width="8" height="13"/><rect x="262" y="214" width="8" height="13"/>
+          </g>
+          <rect y="262" width="400" height="38" fill="#06261d"/>
+          <g fill="#0b3a2d"><path d="M0 262 C60 252 120 266 200 258 S340 252 400 262 V270 H0Z"/></g>
+        </svg>
+        <figcaption><b>الدرعية</b>مهد الدولة السعودية الأولى (رسم توضيحي).</figcaption>
+      </figure>
+
+      <figure class="ph">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="مدينة حديثة بأبراجها في الليل">
+          <defs>
+            <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04201a"/><stop offset="1" stop-color="#0a4a37"/></linearGradient>
+            <pattern id="win" width="9" height="12" patternUnits="userSpaceOnUse"><rect x="2.5" y="3" width="3.5" height="5" fill="#f3d994" opacity=".6"/></pattern>
+            <g id="towers">
+              <rect x="30" y="170" width="44" height="130"/>
+              <rect x="82" y="130" width="40" height="170"/>
+              <rect x="130" y="190" width="50" height="110"/>
+              <path d="M205 300 V92 L232 62 L259 92 V300Z"/>
+              <rect x="268" y="152" width="46" height="148"/>
+              <path d="M322 300 V142 L368 120 V300Z"/>
+            </g>
+            <clipPath id="tw"><use href="#towers"/></clipPath>
+          </defs>
+          <rect width="400" height="300" fill="url(#g3)"/>
+          <g fill="#f3eee2" opacity=".65"><circle cx="30" cy="30" r="1.3"/><circle cx="96" cy="64" r="1"/><circle cx="170" cy="28" r="1.4"/><circle cx="300" cy="40" r="1.2"/><circle cx="360" cy="74" r="1"/><circle cx="260" cy="96" r="1"/></g>
+          <circle cx="334" cy="44" r="14" fill="#f3d994" opacity=".9"/>
+          <use href="#towers" fill="#0a3a2d" stroke="#d8b66c" stroke-opacity=".4" stroke-width="1"/>
+          <rect width="400" height="300" fill="url(#win)" clip-path="url(#tw)"/>
+          <line x1="232" y1="62" x2="232" y2="34" stroke="#d8b66c" stroke-width="1.5"/>
+          <rect y="284" width="400" height="16" fill="#04150f"/>
+        </svg>
+        <figcaption><b>مدن حديثة</b>طموحٌ يعلو كل يوم.</figcaption>
+      </figure>
+
+      <figure class="ph">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="سفينة شراعية على البحر الأحمر عند الغروب">
+          <defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#072c23"/><stop offset=".5" stop-color="#0f6b4d"/><stop offset="1" stop-color="#d8b66c"/></linearGradient></defs>
+          <rect width="400" height="300" fill="url(#g4)"/>
+          <g fill="#f3eee2" opacity=".55"><circle cx="46" cy="32" r="1.2"/><circle cx="330" cy="50" r="1.3"/><circle cx="110" cy="76" r="1"/></g>
+          <circle cx="200" cy="192" r="58" fill="#f3d994" opacity=".95"/>
+          <rect y="192" width="400" height="108" fill="#0a3a2d"/>
+          <g stroke="#f3d994" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"><path d="M150 246h100M164 256h72M180 266h40"/></g>
+          <path d="M0 236 C40 228 60 244 100 236 S160 228 200 236 S280 244 320 236 S380 230 400 236 V300H0Z" fill="#082f25" opacity=".9"/>
+          <path d="M0 270 C50 262 90 278 140 270 S240 262 290 270 S360 276 400 268 V300H0Z" fill="#06261d"/>
+          <g fill="#04150f">
+            <path d="M118 214 H286 C278 238 160 240 118 214Z"/>
+            <path d="M286 214 L304 198 L282 208Z"/>
+            <path d="M198 120 L268 208 H198Z"/>
+            <path d="M192 142 L136 208 H192Z"/>
+            <rect x="195" y="116" width="3" height="98"/>
+          </g>
+        </svg>
+        <figcaption><b>البحر الأحمر</b>ساحلٌ ممتد وبحرٌ يحكي عن التجّار والبحّارة.</figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<section id="living">
+  <div class="wrap">
+    <div class="live-head">
+      <div>
+        <div class="kicker">تراث حيّ</div>
+        <h2>عاداتٌ سجّلها العالم</h2>
+        <p class="lead">ست حكايات من التراث غير المادي، تتوارثها الأجيال وسجّلتها اليونسكو. اضغط على أي بطاقة لتنقلب وتظهر صورتها.</p>
+      </div>
+      <svg class="dallah" viewBox="0 0 220 240" role="img" aria-label="دلّة قهوة عربية يتصاعد منها البخار">
+        <defs><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d994"/><stop offset=".55" stop-color="#d8b66c"/><stop offset="1" stop-color="#a97f35"/></linearGradient></defs>
+        <g class="steam" stroke="#f3eee2" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55">
+          <path d="M26 66 C20 54 32 46 26 34"/><path d="M38 68 C32 56 44 48 38 36"/><path d="M50 72 C44 60 56 52 50 40"/>
+        </g>
+        <path d="M72 152 C48 142 34 118 30 86 L46 84 C50 106 62 118 82 128Z" fill="url(#g5)"/>
+        <path d="M70 210 C48 186 54 142 84 122 L84 104 L136 104 L136 122 C166 142 172 186 150 210Z" fill="url(#g5)"/>
+        <path d="M80 104 L140 104 L132 88 L88 88Z" fill="#f3d994"/>
+        <rect x="107" y="80" width="6" height="9" fill="#d8b66c"/><circle cx="110" cy="76" r="7" fill="#f3d994"/>
+        <path d="M150 128 C196 126 200 190 156 198" stroke="#d8b66c" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <rect x="60" y="210" width="100" height="9" rx="3" fill="#a97f35"/>
+        <g stroke="#7a5a22" stroke-width="2" fill="none"><path d="M58 164 C90 174 130 174 162 164"/><path d="M62 184 C92 194 128 194 158 184"/></g>
+        <g fill="#7a5a22"><path d="M110 168 l6 6 l-6 6 l-6 -6z"/><path d="M92 170 l4 4 l-4 4 l-4 -4z"/><path d="M128 170 l4 4 l-4 4 l-4 -4z"/></g>
+      </svg>
+    </div>
+    <div class="flips">
+      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="القهوة العربية، اضغط لرؤية الصورة">
+        <div class="in">
+          <div class="f"><div><div class="y">2015</div><div class="yl">سنة التسجيل لدى اليونسكو</div><h3>القهوة العربية</h3></div><p>رمزُ الكرم والضيافة، تُسكب في فناجين صغيرة للضيف.</p><small>اضغط لرؤية الصورة</small></div>
+          <div class="b"><svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="bk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#072c23"/><stop offset="1" stop-color="#0f6b4d"/></linearGradient></defs><rect width="300" height="240" fill="url(#bk1)"/><ellipse cx="150" cy="196" rx="136" ry="12" fill="#a97f35"/><ellipse cx="150" cy="193" rx="136" ry="10" fill="#d8b66c"/><g transform="translate(4 20) scale(.8)"><path d="M72 152 C48 142 34 118 30 86 L46 84 C50 106 62 118 82 128Z" fill="url(#g5)"/><path d="M70 210 C48 186 54 142 84 122 L84 104 L136 104 L136 122 C166 142 172 186 150 210Z" fill="url(#g5)"/><path d="M80 104 L140 104 L132 88 L88 88Z" fill="#f3d994"/><rect x="107" y="80" width="6" height="9" fill="#d8b66c"/><circle cx="110" cy="76" r="7" fill="#f3d994"/><path d="M150 128 C196 126 200 190 156 198" stroke="#d8b66c" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="60" y="210" width="100" height="9" rx="3" fill="#a97f35"/><g stroke="#7a5a22" stroke-width="2" fill="none"><path d="M58 164 C90 174 130 174 162 164"/><path d="M62 184 C92 194 128 194 158 184"/></g></g><g fill="url(#g5)"><path d="M190 168 h34 c0 16-7 24-17 24 s-17-8-17-24z"/><path d="M236 168 h34 c0 16-7 24-17 24 s-17-8-17-24z"/></g><g fill="#a97f35"><rect x="197" y="191" width="20" height="4" rx="2"/><rect x="243" y="191" width="20" height="4" rx="2"/></g><g stroke="#f3eee2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".55"><path d="M207 158 C201 148 213 142 207 132"/><path d="M253 158 C247 148 259 142 253 132"/></g></svg><div class="cap">القهوة العربية</div></div>
+        </div>
+      </div>
+      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="العرضة النجدية، اضغط لرؤية الصورة">
+        <div class="in">
+          <div class="f"><div><div class="y">2015</div><div class="yl">سنة التسجيل لدى اليونسكو</div><h3>العرضة النجدية</h3></div><p>فنٌّ أدائي يجمع الشعر والطبول والسيوف، يُؤدّى في الأعياد والمناسبات الوطنية.</p><small>اضغط لرؤية الصورة</small></div>
+          <div class="b"><svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="bk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#072c23"/><stop offset=".6" stop-color="#0f6b4d"/><stop offset="1" stop-color="#d8b66c"/></linearGradient></defs><rect width="300" height="240" fill="url(#bk2)"/><circle cx="150" cy="150" r="70" fill="#f3d994" opacity=".8"/><rect y="198" width="300" height="42" fill="#06261d"/><g fill="#04150f"><circle cx="48" cy="104" r="7"/><path d="M39 110 Q48 95 57 110 L59 124 H37 Z"/><path d="M36 124 H60 L63 200 H33 Z"/><path d="M56 130 L70 100" stroke="#04150f" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M70 100 L82 52" stroke="#f3d994" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M65 99 l10 4" stroke="#f3d994" stroke-width="2.5" stroke-linecap="round" fill="none"/><circle cx="99" cy="104" r="7"/><path d="M90 110 Q99 95 108 110 L110 124 H88 Z"/><path d="M87 124 H111 L114 200 H84 Z"/><path d="M107 130 L121 108" stroke="#04150f" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M121 108 L135 66" stroke="#f3d994" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M116 107 l10 4" stroke="#f3d994" stroke-width="2.5" stroke-linecap="round" fill="none"/><circle cx="150" cy="104" r="7"/><path d="M141 110 Q150 95 159 110 L161 124 H139 Z"/><path d="M138 124 H162 L165 200 H135 Z"/><path d="M158 130 L172 100" stroke="#04150f" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M172 100 L184 52" stroke="#f3d994" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M167 99 l10 4" stroke="#f3d994" stroke-width="2.5" stroke-linecap="round" fill="none"/><circle cx="201" cy="104" r="7"/><path d="M192 110 Q201 95 210 110 L212 124 H190 Z"/><path d="M189 124 H213 L216 200 H186 Z"/><path d="M209 130 L223 108" stroke="#04150f" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M223 108 L237 66" stroke="#f3d994" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M218 107 l10 4" stroke="#f3d994" stroke-width="2.5" stroke-linecap="round" fill="none"/><circle cx="252" cy="104" r="7"/><path d="M243 110 Q252 95 261 110 L263 124 H241 Z"/><path d="M240 124 H264 L267 200 H237 Z"/><path d="M260 130 L274 100" stroke="#04150f" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M274 100 L286 52" stroke="#f3d994" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M269 99 l10 4" stroke="#f3d994" stroke-width="2.5" stroke-linecap="round" fill="none"/></g></svg><div class="cap">العرضة النجدية</div></div>
+        </div>
+      </div>
+      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="القط العسيري، اضغط لرؤية الصورة">
+        <div class="in">
+          <div class="f"><div><div class="y">2017</div><div class="yl">سنة التسجيل لدى اليونسكو</div><h3>القط العسيري</h3></div><p>زخرفة جدران البيوت في عسير، تتوارثها النساء بألوانٍ ونقوشٍ هندسية زاهية.</p><small>اضغط لرؤية الصورة</small></div>
+          <div class="b"><svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="qz" width="30" height="40" patternUnits="userSpaceOnUse"><rect width="30" height="40" fill="#f3eee2"/><path d="M0 40 L15 0 L30 40Z" fill="#1f5fa8"/><path d="M-15 0 L0 40 L15 0Z M15 0 L30 40 L45 0Z" fill="#e8b923"/></pattern><g id="qd"><path d="M0 -44 L44 0 L0 44 L-44 0Z" fill="#c8372d"/><path d="M0 -34 L34 0 L0 34 L-34 0Z" fill="#f3eee2"/><path d="M0 -26 L26 0 L0 26 L-26 0Z" fill="#1f5fa8"/><path d="M0 -17 L17 0 L0 17 L-17 0Z" fill="#e8b923"/><path d="M0 -8 L8 0 L0 8 L-8 0Z" fill="#111"/></g></defs><rect width="300" height="240" fill="#f3eee2"/><rect width="300" height="12" fill="#111"/><rect y="12" width="300" height="8" fill="#c8372d"/><rect y="26" width="300" height="6" fill="#e8b923"/><rect y="40" width="300" height="40" fill="url(#qz)"/><rect y="80" width="300" height="6" fill="#1c8c57"/><use href="#qd" x="58" y="140"/><use href="#qd" x="150" y="140"/><use href="#qd" x="242" y="140"/><rect y="194" width="300" height="6" fill="#1c8c57"/><rect y="200" width="300" height="40" fill="url(#qz)"/></svg><div class="cap">القط العسيري</div></div>
+        </div>
+      </div>
+      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="النخلة، اضغط لرؤية الصورة">
+        <div class="in">
+          <div class="f"><div><div class="y">2019</div><div class="yl">سنة التسجيل لدى اليونسكو</div><h3>النخلة</h3></div><p>شجرة الخير والعطاء، غذاءٌ وظلٌّ وحِرف، سُجّلت في ملفٍ مشترك مع دول أخرى.</p><small>اضغط لرؤية الصورة</small></div>
+          <div class="b"><svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="bk4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#072c23"/><stop offset=".6" stop-color="#0f6b4d"/><stop offset="1" stop-color="#d8b66c"/></linearGradient></defs><rect width="300" height="240" fill="url(#bk4)"/><circle cx="232" cy="150" r="32" fill="#f3d994" opacity=".9"/><path d="M0 202 C70 182 140 207 220 192 C270 182 300 194 300 192 V240 H0Z" fill="#0b3a2d"/><path d="M0 224 C90 208 190 230 300 214 V240 H0Z" fill="#06261d"/><g stroke="#04150f" fill="none" stroke-linecap="round"><path d="M120 226 C124 190 116 150 124 100" stroke-width="9"/><path d="M124 100 C96 78 66 82 40 104" stroke-width="5"/><path d="M124 100 C100 66 74 56 48 62" stroke-width="5"/><path d="M124 100 C124 70 138 50 160 42" stroke-width="5"/><path d="M124 100 C152 80 182 84 206 106" stroke-width="5"/><path d="M124 100 C150 68 182 62 210 70" stroke-width="5"/><path d="M124 100 C116 74 100 58 80 52" stroke-width="5"/></g><g fill="#c0612b"><circle cx="114" cy="110" r="5"/><circle cx="124" cy="115" r="5"/><circle cx="134" cy="110" r="5"/><circle cx="119" cy="122" r="5"/><circle cx="129" cy="122" r="5"/></g></svg><div class="cap">النخلة</div></div>
+        </div>
+      </div>
+      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="السدو، اضغط لرؤية الصورة">
+        <div class="in">
+          <div class="f"><div><div class="y">2020</div><div class="yl">سنة التسجيل لدى اليونسكو</div><h3>السدو</h3></div><p>حِرفة نسج الصوف والوبر بخيوطٍ ملوّنة وزخارف هندسية، بملفٍ مشترك مع الكويت.</p><small>اضغط لرؤية الصورة</small></div>
+          <div class="b"><svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="240" fill="#04150f"/><g transform="translate(0 16) scale(2)"><rect width="150" height="30" fill="url(#sadu)"/></g><rect y="82" width="300" height="5" fill="#9a2f2f"/><rect y="90" width="300" height="3" fill="#f3eee2"/><rect y="96" width="300" height="5" fill="#d8b66c"/><g transform="translate(0 106) scale(2)"><rect width="150" height="30" fill="url(#sadu)"/></g><rect y="170" width="300" height="5" fill="#d8b66c"/><rect y="178" width="300" height="3" fill="#f3eee2"/><rect y="184" width="300" height="5" fill="#9a2f2f"/><path d="M6 198V226 M30 198V232 M54 198V238 M78 198V226 M102 198V232 M126 198V238 M150 198V226 M174 198V232 M198 198V238 M222 198V226 M246 198V232 M270 198V238 M294 198V226 " stroke="#d8b66c" stroke-width="2.5"/><path d="M18 198V222 M42 198V228 M66 198V234 M90 198V222 M114 198V228 M138 198V234 M162 198V222 M186 198V228 M210 198V234 M234 198V222 M258 198V228 M282 198V234 " stroke="#9a2f2f" stroke-width="2.5"/></svg><div class="cap">السدو</div></div>
+        </div>
+      </div>
+      <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="الخط العربي، اضغط لرؤية الصورة">
+        <div class="in">
+          <div class="f"><div><div class="y">2021</div><div class="yl">سنة التسجيل لدى اليونسكو</div><h3>الخط العربي</h3></div><p>فنُّ الحروف الذي زيّن المصاحف والمساجد والمخطوطات، بملفٍ مشترك بين عدة دول عربية.</p><small>اضغط لرؤية الصورة</small></div>
+          <div class="b"><svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="bk6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04201a"/><stop offset="1" stop-color="#0a4a37"/></linearGradient></defs><rect width="300" height="240" fill="url(#bk6)"/><rect x="10" y="10" width="280" height="220" fill="none" stroke="#d8b66c" stroke-opacity=".5"/><rect x="16" y="16" width="268" height="208" fill="none" stroke="#d8b66c" stroke-opacity=".25"/><text x="150" y="128" text-anchor="middle" font-family="Amiri,Traditional Arabic,serif" font-weight="700" font-size="104" fill="url(#g5)">وطني</text><path d="M72 146 C110 164 190 164 228 146" stroke="#d8b66c" stroke-width="2" fill="none" stroke-linecap="round"/><text x="150" y="182" text-anchor="middle" font-family="Amiri,Traditional Arabic,serif" font-size="20" fill="#f3eee2" opacity=".8">فنّ الحروف</text><path d="M236 196 L262 158 L270 164 L244 202Z" fill="#d8b66c"/><path d="M236 196 L244 202 L234 208Z" fill="#f3eee2"/><circle cx="226" cy="212" r="2.5" fill="#f3d994"/></svg><div class="cap">الخط العربي</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="leaders">
+  <div class="wrap">
+    <div class="kicker">القادة</div>
+    <h2>قادةٌ بنوا الوطن</h2>
+    <p class="lead">منذ التوحيد، تعاقب على حكم المملكة سبعة ملوك، حملوا الأمانة وخدموا الحرمين الشريفين والشعب.</p>
+    <ul class="kings">
+      <li><b>الملك عبدالعزيز بن عبدالرحمن آل سعود</b><span>1932 – 1953</span><em>المؤسس وموحّد المملكة</em></li>
+      <li><b>الملك سعود بن عبدالعزيز</b><span>1953 – 1964</span></li>
+      <li><b>الملك فيصل بن عبدالعزيز</b><span>1964 – 1975</span></li>
+      <li><b>الملك خالد بن عبدالعزيز</b><span>1975 – 1982</span></li>
+      <li><b>الملك فهد بن عبدالعزيز</b><span>1982 – 2005</span></li>
+      <li><b>الملك عبدالله بن عبدالعزيز</b><span>2005 – 2015</span></li>
+      <li><b>الملك سلمان بن عبدالعزيز</b><span>تولّى الحكم عام 2015</span></li>
+    </ul>
+    <p class="pray">رحم الله من مضى منهم، وحفظ الله قيادتنا وبلادنا وشعبنا.</p>
+  </div>
+</section>
+
+<section id="vision">
+  <div class="wrap">
+    <div class="kicker">المستقبل</div>
+    <h2>رؤية السعودية 2030</h2>
+    <p class="lead">لا يكتفي الوطن بأمجاد الماضي، فهو يبني اليوم ما سنفخر به غدًا. أُطلقت الرؤية في أبريل 2016، وتقوم على ثلاث ركائز.</p>
+    <div class="pillars">
+      <div class="pillar"><h3>مجتمع حيوي</h3><p>جذوره راسخة في قيمنا وهويتنا، وفيه حياة جيدة وبيئة جاذبة لأهله وزواره.</p></div>
+      <div class="pillar"><h3>اقتصاد مزدهر</h3><p>فرص عمل للجميع، وتنويع لمصادر الدخل، وتعليم يواكب احتياجات المستقبل.</p></div>
+      <div class="pillar"><h3>وطن طموح</h3><p>حكومة فاعلة، ومسؤولية يتشاركها المواطن والقطاعان العام والخاص.</p></div>
+    </div>
+    <p class="vision-note">وأنت أيها الطالب جزء من هذه الرؤية: بتعلّمك، وإتقانك، وأخلاقك.</p>
+  </div>
+</section>
+
+<section id="feelings">
+  <div class="wrap">
+    <div class="kicker">من القلب</div>
+    <h2>ماذا يعني لنا الوطن؟</h2>
+    <p class="lead" style="color:var(--paper);opacity:.8">اختر شعورًا واقرأ ما يقوله القلب.</p>
+    <div class="tabs" role="tablist" aria-label="مشاعر الوطن">
+      <button class="tab" role="tab" id="t-love" aria-controls="p-love" aria-selected="true" tabindex="0">حبّ</button>
+      <button class="tab" role="tab" id="t-thanks" aria-controls="p-thanks" aria-selected="false" tabindex="-1">امتنان</button>
+      <button class="tab" role="tab" id="t-pride" aria-controls="p-pride" aria-selected="false" tabindex="-1">فخر</button>
+      <button class="tab" role="tab" id="t-loyal" aria-controls="p-loyal" aria-selected="false" tabindex="-1">ولاء</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-love" aria-labelledby="t-love">
+      <div class="word gold-text">حبّ</div>
+      <p>أحبّك يا وطني كما يحبّ الطفل بيته الأول: بلا شرط ولا سبب. في ترابك خطوتُ أولى خطواتي، وتحت سمائك كبرت أحلامي، وفي كل زاوية منك ذكرى تناديني. أحبّك في هدوء صباحاتك، وفي زحام مدنك، وفي سكون صحرائك حين تحكي لنا قصص الأجداد.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-thanks" aria-labelledby="t-thanks" hidden>
+      <div class="word gold-text">امتنان</div>
+      <p>شكرًا يا وطن. شكرًا لأنك منحتنا الأمان فنمنا مطمئنين، ومنحتنا التعليم فانفتحت أمامنا الكتب، ومنحتنا الفرصة فمددنا أيدينا نحو المستقبل. شكرًا لقائدٍ سهر، وجنديٍّ حمى، ومعلّمٍ أعطى، ووالدين ربّوا أجيالًا تعرف قيمة هذه الأرض.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-pride" aria-labelledby="t-pride" hidden>
+      <div class="word gold-text">فخر</div>
+      <p>أفتخر بأنني أنتمي إلى أرضٍ فيها الحرمان الشريفان، وإلى تاريخٍ بدأ من الدرعية ووصل إلى رؤيةٍ تصنع المستقبل. أفتخر بأن اسم بلادي يُذكر في العالم باحترام، وبأن أبناءها يحملون الطموح في صدورهم والعلم في أيديهم.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="p-loyal" aria-labelledby="t-loyal" hidden>
+      <div class="word gold-text">ولاء</div>
+      <p>ولائي لك يا وطني عهدٌ لا يتغير بتغير الأيام. أقف مع قيادتي، وأحفظ وحدة صفّنا، وأبذل جهدي في دراستي وعملي، وأجعل سلوكي في كل مكان صورةً تشرّف اسم السعودية. حفظ الله بلادنا وقيادتها وشعبها.</p>
+    </div>
+  </div>
+</section>
+
+<section id="quotes">
+  <div class="wrap">
+    <div class="kicker">مقولات</div>
+    <h2>كلماتٌ عن الوطن</h2>
+    <div class="qgrid">
+      <blockquote class="q feature">همّة السعوديين مثل جبل طويق، لن تنكسر إلا إذا انهدّ هذا الجبل.<cite>ولي العهد الأمير محمد بن سلمان</cite></blockquote>
+      <blockquote class="q">الوطن ليس مكانًا نسكنه، بل معنى يسكننا.<cite>من وحي الوطن</cite></blockquote>
+      <blockquote class="q">في السعودية تجتمع قداسة المكان بعراقة التاريخ وطموح المستقبل.<cite>من وحي الوطن</cite></blockquote>
+      <blockquote class="q">من أحبّ وطنه عمّره بعلمه وأخلاقه قبل أن يرفع له الشعارات.<cite>من وحي الوطن</cite></blockquote>
+      <blockquote class="q">نحن أبناء أرضٍ توحّدت بعد جهدٍ وتضحية، فلنحفظ وحدتها بكل ما نملك.<cite>من وحي الوطن</cite></blockquote>
+      <blockquote class="q">ما أجمل أن تعود إلى أرضك فتجد فيها اسمك ووجوه أهلك.<cite>من وحي الوطن</cite></blockquote>
+      <blockquote class="q">يوم بدينا.<cite>شعار يوم التأسيس</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="pledge">
+  <div class="wrap">
+    <div class="pledge-grid">
+      <div>
+        <div class="kicker">الولاء</div>
+        <h2>عهدٌ نجدّده كل يوم</h2>
+        <ol class="oath">
+          <li>أن أحفظ ديني ووطني، وأعتزّ بهما.</li>
+          <li>أن أطيع قيادتي، وأحافظ على وحدة صفّنا.</li>
+          <li>أن أتعلّم وأعمل بإتقان، لأُسهم في نهضة بلادي.</li>
+          <li>أن أحافظ على مقدّرات الوطن وأرضه ونظافة شوارعه.</li>
+          <li>أن أمثّل السعودية بأخلاقي أينما كنت.</li>
+        </ol>
+      </div>
+      <div class="vow">
+        <button class="btn solid" id="vow-btn" type="button">أعاهد الله ثم وطني</button>
+        <p id="vow-msg" aria-live="polite">اضغط على الزر لتجديد العهد.</p>
+        <p class="cnt" id="vow-cnt"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="sadu" aria-hidden="true"><svg width="100%" height="30"><rect width="100%" height="30" fill="url(#sadu)"/></svg></div>
+
+<footer>
+  <div class="wrap">
+    <div class="big gold-text">دام عزّك يا وطن</div>
+    <p>المملكة العربية السعودية، أرض الحرمين ومهد الوحدة والطموح.</p>
+    <p class="author">إعداد الطالب: <strong class="gold-text">عبدالله الغامدي</strong></p>
+    <p class="tiny">مشروع الوحدة الرابعة: البرمجة بلغة ترميز النص التشعبي HTML</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* live age since unification (23 Sept 1932) */
+  try{
+    var n=new Date();
+    var today=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate());
+    var y=n.getFullYear()-1932;
+    if(today<Date.UTC(n.getFullYear(),8,23)) y--;
+    var d=Math.round((today-Date.UTC(1932+y,8,23))/864e5);
+    $('#age-years').textContent=y;
+    $('#age-days').textContent=d===0?'واليوم ذكرى التوحيد':'و '+d+' يومًا منذ 23 سبتمبر 1932';
+  }catch(e){}
+
+  /* progress bar */
+  var bar=$('#progress');
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    var p=h>0?Math.min(1,Math.max(0,window.scrollY/h)):0;
+    bar.style.transform='scaleX('+p+')';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* count-up for stats when they scroll into view */
+  function fmt(v,dec){return v.toFixed(dec)}
+  var counters=$$('[data-count]');
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        io.unobserve(en.target);
+        var el=en.target,t=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||'0',10),t0=null;
+        function step(ts){
+          if(t0===null) t0=ts;
+          var k=Math.min(1,(ts-t0)/1400),e=1-Math.pow(1-k,3);
+          el.textContent=fmt(t*e,dec);
+          if(k<1) requestAnimationFrame(step); else el.textContent=fmt(t,dec);
+        }
+        requestAnimationFrame(step);
+      });
+    },{threshold:.6});
+    counters.forEach(function(c){io.observe(c)});
+  }
+
+  /* Hijri and Gregorian date */
+  try{
+    var now0=new Date();
+    var hj=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now0);
+    var gr=new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'}).format(now0);
+    var db=$('#datebar');
+    var s1=document.createElement('span'),dot=document.createElement('i'),s2=document.createElement('span');
+    s1.textContent=hj;s2.textContent=gr;
+    db.appendChild(s1);db.appendChild(dot);db.appendChild(s2);
+    db.hidden=false;
+  }catch(e){}
+
+  /* countdowns to National Day and Founding Day */
+  function pad(v){return v<10?'0'+v:''+v}
+  var cds=$$('.cd');
+  function renderCd(el){
+    var m=parseInt(el.dataset.m,10),d=parseInt(el.dataset.d,10),n=new Date();
+    var start=new Date(n.getFullYear(),m,d),end=new Date(n.getFullYear(),m,d+1);
+    var isToday=n>=start&&n<end;
+    var units=$('.units',el),msg=$('.cd-today',el);
+    if(isToday){units.hidden=true;msg.hidden=false;return}
+    units.hidden=false;msg.hidden=true;
+    var t=n>=end?new Date(n.getFullYear()+1,m,d):start;
+    var diff=t-n;
+    $('[data-u="d"]',el).textContent=Math.floor(diff/864e5);
+    $('[data-u="h"]',el).textContent=pad(Math.floor(diff%864e5/36e5));
+    $('[data-u="m"]',el).textContent=pad(Math.floor(diff%36e5/6e4));
+    $('[data-u="s"]',el).textContent=pad(Math.floor(diff%6e4/1e3));
+  }
+  function tickCd(){cds.forEach(renderCd)}
+  tickCd();setInterval(tickCd,1000);
+
+  /* flip cards */
+  $$('.flip').forEach(function(f){
+    function toggle(){var on=f.classList.toggle('on');f.setAttribute('aria-pressed',on?'true':'false')}
+    f.addEventListener('click',toggle);
+    f.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}
+    });
+  });
+
+  /* feelings tabs */
+  var tabs=$$('[role="tab"]');
+  function select(tab,focus){
+    tabs.forEach(function(t){
+      var on=t===tab;
+      t.setAttribute('aria-selected',on?'true':'false');
+      t.tabIndex=on?0:-1;
+      var p=document.getElementById(t.getAttribute('aria-controls'));
+      if(p) p.hidden=!on;
+    });
+    if(focus) tab.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t)});
+    t.addEventListener('keydown',function(e){
+      var k=e.key,next=null;
+      if(k==='ArrowLeft') next=tabs[(i+1)%tabs.length];      /* RTL: left = next */
+      else if(k==='ArrowRight') next=tabs[(i-1+tabs.length)%tabs.length];
+      else if(k==='Home') next=tabs[0];
+      else if(k==='End') next=tabs[tabs.length-1];
+      if(next){e.preventDefault();select(next,true)}
+    });
+  });
+
+  /* pledge */
+  var btn=$('#vow-btn'),msg=$('#vow-msg'),cnt=$('#vow-cnt');
+  var msgs=['لبّيك يا وطن. عهدٌ نجدّده كل يوم: دام عزّك ودام أهلك.','نعاهدك أن نبقى أوفياء، وأن نبني لك كما بنى الأوائل.','حفظ الله بلادنا وقيادتنا وشعبنا، ودام الوطن عزيزًا.','وطني، أنت الأمان وأنت الفخر، وعهدي لك لا يتغير.'];
+  var count=0;
+  try{count=parseInt(localStorage.getItem('watan-vow')||'0',10)||0}catch(e){}
+  function showCount(){cnt.textContent=count>0?'جدّدتَ العهد '+count+' مرة على هذا الجهاز':''}
+  showCount();
+  btn.addEventListener('click',function(){
+    count++;
+    try{localStorage.setItem('watan-vow',String(count))}catch(e){}
+    msg.textContent=msgs[(count-1)%msgs.length];
+    showCount();
+    if(reduce) return;
+    var r=btn.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+    for(var i=0;i<22;i++){
+      var s=document.createElement('span');
+      s.className='spark';
+      s.style.left=cx+'px';s.style.top=cy+'px';
+      document.body.appendChild(s);
+      var a=Math.random()*Math.PI*2,dist=70+Math.random()*130;
+      var dx=Math.cos(a)*dist,dy=Math.sin(a)*dist;
+      var an=s.animate([
+        {transform:'translate(0,0) rotate(45deg) scale(1)',opacity:1},
+        {transform:'translate('+dx+'px,'+dy+'px) rotate(225deg) scale(.2)',opacity:0}
+      ],{duration:900+Math.random()*500,easing:'cubic-bezier(.2,.7,.2,1)'});
+      an.onfinish=(function(el){return function(){el.remove()}})(s);
+    }
+  });
+})();
+</script>
