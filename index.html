@@ -18,6 +18,7 @@
   --f-quote:'Amiri','Traditional Arabic','Times New Roman',serif;
   --f-body:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;
   --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23d8b66c' stroke-opacity='.14' stroke-width='1'%3E%3Crect x='18' y='18' width='36' height='36'/%3E%3Crect x='18' y='18' width='36' height='36' transform='rotate(45 36 36)'/%3E%3C/g%3E%3C/svg%3E");
+  --glass-rgb:4,32,26;--wash-rgb:255,255,255;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -48,7 +49,7 @@ h2{
 
 /* progress + nav */
 .progress{position:fixed;top:env(safe-area-inset-top,0px);right:0;left:0;height:3px;z-index:45;background:linear-gradient(90deg,var(--gold),var(--gold-hi));transform:scaleX(0);transform-origin:right}
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(4,32,26,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(var(--glass-rgb),.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:28px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;min-height:58px}
 .nav .wrap::-webkit-scrollbar{display:none}
 .brand{font:700 1.3rem var(--f-display);color:var(--gold);text-decoration:none;flex:none}
@@ -97,7 +98,7 @@ h2{
 .regions{margin-top:44px}
 .regions h3{font:600 1.15rem var(--f-body);color:var(--gold);margin-bottom:14px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
-.chips li{border:1px solid var(--line);padding:.35rem 1.05rem;border-radius:999px;font-size:.98rem;background:rgba(255,255,255,.02);transition:border-color .2s,color .2s}
+.chips li{border:1px solid var(--line);padding:.35rem 1.05rem;border-radius:999px;font-size:.98rem;background:rgba(var(--wash-rgb),.02);transition:border-color .2s,color .2s}
 .chips li:hover{border-color:var(--gold);color:var(--gold-hi)}
 
 /* history */
@@ -113,7 +114,7 @@ h2{
 .timeline li.big h3{color:var(--gold-hi);font-size:1.45rem}
 
 /* heritage */
-.haramain{margin:44px 0 28px;padding:30px clamp(20px,4vw,44px);border:1px solid var(--line);background:linear-gradient(120deg,rgba(15,107,77,.35),rgba(4,32,26,.2))}
+.haramain{margin:44px 0 28px;padding:30px clamp(20px,4vw,44px);border:1px solid var(--line);background:linear-gradient(120deg,rgba(15,107,77,.35),rgba(var(--glass-rgb),.2))}
 .haramain p{font:400 clamp(1.3rem,2.6vw,1.75rem)/1.9 var(--f-quote);max-width:46ch}
 .haramain strong{color:var(--gold-hi);font-weight:700}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
@@ -138,7 +139,7 @@ figure.ph figcaption{padding:16px 20px 18px;border-top:1px solid var(--line);col
 figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--gold-hi)}
 
 /* date bar */
-.datebar{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px;padding:.45rem 1.15rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;color:var(--mute);background:rgba(4,32,26,.5)}
+.datebar{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px;padding:.45rem 1.15rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;color:var(--mute);background:rgba(var(--glass-rgb),.5)}
 .datebar[hidden]{display:none}
 .datebar i{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);display:block}
 .datebar span:first-child{color:var(--gold-hi)}
@@ -150,7 +151,7 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 /* countdown */
 #days{background:linear-gradient(120deg,var(--green),var(--ink-2) 80%)}
 .cds{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
-.cd-card{border:1px solid var(--line);background:rgba(4,32,26,.55);padding:28px clamp(18px,3vw,34px) 32px;min-width:0}
+.cd-card{border:1px solid var(--line);background:rgba(var(--glass-rgb),.55);padding:28px clamp(18px,3vw,34px) 32px;min-width:0}
 .cd-card h3{font:700 1.8rem var(--f-display);color:var(--gold-hi)}
 .cd-card .dt{color:var(--mute);font-size:.95rem;margin:2px 0 22px}
 .units{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
@@ -193,7 +194,7 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 /* kings table */
 .tbl-wrap{margin-top:40px;overflow-x:auto;border:1px solid var(--line)}
 .kings-table{width:100%;border-collapse:collapse;min-width:560px;font-size:1rem}
-.kings-table caption{caption-side:top;text-align:right;padding:14px 18px;font:600 1rem var(--f-body);color:var(--gold);border-bottom:1px solid var(--line);background:rgba(4,32,26,.5)}
+.kings-table caption{caption-side:top;text-align:right;padding:14px 18px;font:600 1rem var(--f-body);color:var(--gold);border-bottom:1px solid var(--line);background:rgba(var(--glass-rgb),.5)}
 .kings-table th,.kings-table td{padding:14px 18px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 .kings-table thead th{font:600 .92rem var(--f-body);color:var(--gold);background:var(--ink)}
 .kings-table tbody th{font-weight:500;color:var(--paper)}
@@ -205,13 +206,13 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 /* quiz */
 :root{--ok:#4fc08d;--bad:#e0706a}
 #quiz{background:var(--ink-2);background-image:var(--pattern)}
-.quiz{margin-top:36px;max-width:760px;border:1px solid var(--line);background:rgba(4,32,26,.7);padding:clamp(20px,4vw,38px)}
+.quiz{margin-top:36px;max-width:760px;border:1px solid var(--line);background:rgba(var(--glass-rgb),.7);padding:clamp(20px,4vw,38px)}
 .qmeta{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:.92rem;margin-bottom:10px}
 .qbar{height:4px;background:var(--line);margin-bottom:26px}
 .qbar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
 .qq{font:700 clamp(1.3rem,3vw,1.8rem)/1.7 var(--f-display);margin-bottom:22px}
 .qopts{display:grid;gap:12px}
-.qopt{font:500 1.05rem var(--f-body);text-align:right;padding:.9rem 1.2rem;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--paper);cursor:pointer;transition:border-color .2s,background .2s}
+.qopt{font:500 1.05rem var(--f-body);text-align:right;padding:.9rem 1.2rem;border:1px solid var(--line);background:rgba(var(--wash-rgb),.03);color:var(--paper);cursor:pointer;transition:border-color .2s,background .2s}
 .qopt:hover:not(:disabled){border-color:var(--gold);background:rgba(216,182,108,.08)}
 .qopt:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
 .qopt:disabled{cursor:default}
@@ -246,7 +247,7 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 
 /* did you know */
 #dyk{padding-block:40px;background:var(--ink)}
-.dyk{display:flex;align-items:center;gap:20px 34px;flex-wrap:wrap;border:1px solid var(--line);padding:26px clamp(18px,4vw,40px);background:linear-gradient(110deg,rgba(15,107,77,.4),rgba(4,32,26,.2))}
+.dyk{display:flex;align-items:center;gap:20px 34px;flex-wrap:wrap;border:1px solid var(--line);padding:26px clamp(18px,4vw,40px);background:linear-gradient(110deg,rgba(15,107,77,.4),rgba(var(--glass-rgb),.2))}
 .dyk-label{font:700 1.7rem var(--f-display);color:var(--gold-hi);flex:none}
 .dyk-text{flex:1 1 320px;min-width:0;font:400 clamp(1.2rem,2.2vw,1.5rem)/1.9 var(--f-quote);margin:0;min-height:3.8em;display:flex;align-items:center}
 .dyk .btn{flex:none}
@@ -262,6 +263,92 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 .share-url{width:min(100%,460px);margin-top:8px;font:400 .95rem var(--f-body);padding:.6rem .9rem;color:var(--paper);background:var(--ink-2);border:1px solid var(--line);text-align:left}
 .share-url[hidden]{display:none}
 
+/* wall */
+.wall-title{font:700 1.7rem var(--f-display);color:var(--gold-hi);margin:56px 0 22px}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.wcard{position:relative;border:1px solid var(--line);background:var(--ink-2);padding:26px 22px 22px;min-width:0;display:flex;flex-direction:column;gap:18px;transition:border-color .25s,transform .25s}
+.wcard:hover{border-color:var(--gold);transform:translateY(-3px)}
+.wcard.mine{border-color:var(--gold);background:linear-gradient(150deg,var(--green),var(--ink-2))}
+.wq{font:700 3.4rem/.6 var(--f-quote);color:var(--gold);height:1.4rem}
+.wcard p{font:400 1.3rem/1.9 var(--f-quote);margin:0;flex:1;overflow-wrap:anywhere}
+.who{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.who b{font:600 1rem var(--f-body)}
+.who small{display:block;color:var(--mute);font-size:.8rem;font-weight:400}
+.av{width:38px;height:38px;flex:none;display:grid;place-items:center;border:1px solid var(--gold);background:rgba(216,182,108,.12);color:var(--gold-hi);font:700 1.15rem var(--f-display);transform:rotate(45deg)}
+.av>*{transform:rotate(-45deg)}
+
+/* light mode */
+html[data-mode="light"]{
+  --ink:#f7f3e8;--ink-2:#ece5d3;--green:#cfe3d8;--green-2:#2f8563;
+  --gold:#8a6a22;--gold-hi:#6b4d10;--paper:#0b2a22;--mute:#4b6158;
+  --line:rgba(138,106,34,.38);--glass-rgb:247,243,232;--wash-rgb:0,0,0;
+  color-scheme:light;
+}
+html[data-mode="light"] .hero{background:radial-gradient(900px 520px at 15% 20%,rgba(47,133,99,.28),transparent 70%),radial-gradient(700px 480px at 90% 90%,rgba(216,182,108,.3),transparent 70%),linear-gradient(180deg,var(--ink-2),var(--ink))}
+html[data-mode="light"] .dunes path:first-child{fill:#cfe3d8}
+html[data-mode="light"] .dunes path:last-child{fill:#f7f3e8}
+html[data-mode="light"] .kings-table thead th{background:var(--ink-2)}
+html[data-mode="light"] .btn.solid{color:#fff}
+html[data-mode="light"] .tab[aria-selected="true"]{color:#fff}
+html[data-mode="light"] .kings-table em{color:#fff}
+
+/* mode toggle */
+.mode{flex:none;margin-inline-start:auto;width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--gold);cursor:pointer;transition:background .2s}
+.mode:hover{background:rgba(216,182,108,.14)}
+.mode:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+.mode svg{width:20px;height:20px;display:block}
+.mode .sun{display:none}
+html[data-mode="light"] .mode .sun{display:block}
+html[data-mode="light"] .mode .moon{display:none}
+
+/* splash */
+.splash{position:fixed;inset:0;z-index:200;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center;background:var(--ink);cursor:pointer;animation:splashOut .7s ease 1.7s forwards}
+.splash svg{width:84px;height:84px;animation:spin 6s linear infinite}
+.splash b{font:700 clamp(2rem,8vw,3.6rem)/1.3 var(--f-display)}
+@keyframes splashOut{to{opacity:0;visibility:hidden}}
+
+/* scroll reveal */
+html.rv-on .rv{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+html.rv-on .rv:not(.in){opacity:.2;transform:translateY(28px)}
+
+/* section ornament */
+main>section:not(.hero){position:relative}
+main>section:not(.hero)::before{content:"";position:absolute;top:-1px;left:50%;width:min(300px,70%);height:14px;transform:translate(-50%,-50%);background:linear-gradient(90deg,transparent,var(--gold)) left center/42% 1px no-repeat,linear-gradient(270deg,transparent,var(--gold)) right center/42% 1px no-repeat;z-index:2;pointer-events:none}
+main>section:not(.hero)::after{content:"";position:absolute;top:-1px;left:50%;width:10px;height:10px;transform:translate(-50%,-50%) rotate(45deg);background:var(--gold);box-shadow:0 0 0 4px var(--ink-2);z-index:3;pointer-events:none}
+.sadu+section::before,.sadu+section::after{display:none}
+html[data-mode="light"] main>section:not(.hero)::after{box-shadow:0 0 0 4px var(--ink)}
+
+/* map */
+#map{background:var(--ink)}
+.map-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;margin-top:36px;align-items:start}
+.rmap{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:minmax(74px,auto);gap:8px;direction:ltr;min-width:0}
+.rt{font:600 .92rem/1.45 var(--f-body);padding:6px;text-align:center;color:var(--paper);background:var(--ink-2);border:1px solid var(--line);cursor:pointer;min-width:0;unicode-bidi:plaintext;transition:background .2s,border-color .2s,color .2s}
+.rt:hover{border-color:var(--gold)}
+.rt:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+.rt[aria-pressed="true"]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.rq{border:1px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--mute);font-size:.85rem;padding:6px;unicode-bidi:plaintext}
+.rpanel{border:1px solid var(--line);padding:28px clamp(18px,3vw,32px);background:linear-gradient(150deg,var(--green),var(--ink-2));min-width:0}
+.rpanel h3{font:700 2rem var(--f-display);color:var(--gold-hi);margin-bottom:6px}
+.rpanel .cap{color:var(--gold);font-weight:600;margin-bottom:14px}
+.rpanel .fx{font:400 1.4rem/1.9 var(--f-quote);margin:0}
+.map-note{margin-top:18px;color:var(--mute);font-size:.9rem}
+
+/* language button */
+.mode.lang{margin-inline-start:auto;font:700 .8rem var(--f-body);letter-spacing:.03em}
+.mode.lang+.mode{margin-inline-start:8px}
+
+/* English (left-to-right) */
+html[lang="en"] body{direction:ltr}
+html[lang="en"] .progress{transform-origin:left}
+html[lang="en"] .kings-table th,html[lang="en"] .kings-table td,html[lang="en"] .kings-table caption{text-align:left}
+html[lang="en"] .fld input,html[lang="en"] .fld select,html[lang="en"] .fld textarea{direction:ltr}
+html[lang="en"] .qopt{text-align:left}
+html[lang="en"] .cnt-c{text-align:right}
+html[lang="en"] .hero p.sub,html[lang="en"] .lead,html[lang="en"] .lc-msg,html[lang="en"] .rpanel .fx,html[lang="en"] .dyk-text,html[lang="en"] .wcard p,html[lang="en"] .panel p,html[lang="en"] .oath li,html[lang="en"] .haramain p,html[lang="en"] .q,html[lang="en"] .cd-today,html[lang="en"] #vow-msg,html[lang="en"] .qfb,html[lang="en"] .qres p{font-family:var(--f-body)}
+html[lang="en"] body{line-height:1.8}
+html[lang="en"] h2{line-height:1.25}
+html[lang="en"] .hero h1{line-height:1.12}
+
 /* leaders */
 #leaders{background:var(--ink-2)}
 .kings{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
@@ -275,7 +362,7 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 /* vision */
 #vision{background:var(--ink);background-image:var(--pattern)}
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
-.pillar{padding:30px 26px;border-top:3px solid var(--gold);background:linear-gradient(180deg,rgba(15,107,77,.4),rgba(4,32,26,.1))}
+.pillar{padding:30px 26px;border-top:3px solid var(--gold);background:linear-gradient(180deg,rgba(15,107,77,.4),rgba(var(--glass-rgb),.1))}
 .pillar h3{font:700 1.8rem var(--f-display);color:var(--gold-hi);margin-bottom:10px}
 .pillar p{color:var(--paper);opacity:.88}
 .vision-note{margin-top:30px;color:var(--mute)}
@@ -283,7 +370,7 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 /* feelings */
 #feelings{background:linear-gradient(160deg,var(--green) 0%,var(--ink-2) 70%)}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.tab{font:600 1.05rem var(--f-body);padding:.7rem 1.7rem;border-radius:999px;border:1px solid var(--line);background:rgba(4,32,26,.4);color:var(--paper);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tab{font:600 1.05rem var(--f-body);padding:.7rem 1.7rem;border-radius:999px;border:1px solid var(--line);background:rgba(var(--glass-rgb),.4);color:var(--paper);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .tab:hover{border-color:var(--gold)}
 .tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
 .panel{margin-top:38px;display:grid;grid-template-columns:auto 1fr;gap:20px clamp(24px,5vw,70px);align-items:center}
@@ -304,7 +391,7 @@ figure.ph figcaption b{display:block;font:600 1.12rem var(--f-body);color:var(--
 .oath{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px;counter-reset:o}
 .oath li{counter-increment:o;display:grid;grid-template-columns:44px 1fr;align-items:baseline;font:400 1.35rem/1.8 var(--f-quote)}
 .oath li::before{content:counter(o);font:700 1.1rem var(--f-display);color:var(--gold);text-align:center}
-.vow{text-align:center;padding:36px 24px;border:1px solid var(--line);background:rgba(4,32,26,.55)}
+.vow{text-align:center;padding:36px 24px;border:1px solid var(--line);background:rgba(var(--glass-rgb),.55)}
 .vow .btn{font-size:1.2rem;padding:1rem 2.4rem}
 #vow-msg{font:400 1.45rem/1.9 var(--f-quote);color:var(--gold-hi);margin-top:24px;min-height:3.8em}
 .vow .cnt{color:var(--mute);font-size:.95rem;margin-top:8px}
@@ -319,7 +406,8 @@ footer .author strong{font:700 1.5rem var(--f-display);margin-inline-start:6px}
 footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
 
 @media (max-width:900px){
-  .hero .wrap,.about-grid,.pledge-grid,.cds,.letter-grid{grid-template-columns:1fr}
+  .hero .wrap,.about-grid,.pledge-grid,.cds,.letter-grid,.map-grid{grid-template-columns:1fr}
+  .wall{grid-template-columns:1fr 1fr}
   .flips{grid-template-columns:1fr 1fr}
   .attire{grid-template-columns:1fr 1fr}
   .cards{grid-template-columns:1fr 1fr}
@@ -329,22 +417,33 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
 }
 @media (max-width:600px){
   body{font-size:1rem}
-  .cards,.qgrid,.gallery,.flips,.attire{grid-template-columns:1fr}
+  .cards,.qgrid,.gallery,.flips,.attire,.wall{grid-template-columns:1fr}
   .q.feature{grid-column:auto}
   .timeline li{grid-template-columns:78px 1fr;}
   .timeline .bd{padding-inline-start:22px}
   .facts{grid-template-columns:1fr 1fr}
   .nav .wrap{gap:20px}
+  .rt{font-size:.78rem;padding:4px}
+  .rmap{grid-auto-rows:minmax(62px,auto);gap:6px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rise,.star-wrap svg,.panel p{animation:none}
+  .splash{display:none}
+  html.rv-on .rv:not(.in){opacity:1;transform:none}
   .card,.btn,.chips li,figure.ph svg,.flip .in{transition:none}
   .steam path{animation:none;opacity:.5}
   .lcard{animation:none}
+  .wcard{transition:none}
   .qbar i{transition:none}
 }
 </style>
+
+<script>try{if(localStorage.getItem('watan-mode')==='light')document.documentElement.setAttribute('data-mode','light')}catch(e){}</script>
+<div class="splash" id="splash" aria-hidden="true">
+  <svg viewBox="0 0 100 100"><g fill="none" stroke="#d8b66c" stroke-width="2.5"><rect x="22" y="22" width="56" height="56"/><rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="12" fill="#d8b66c"/></g></svg>
+  <b class="gold-text">دام عزّك يا وطن</b>
+</div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
@@ -367,6 +466,7 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
   <div class="wrap">
     <a class="brand" href="#top">وطني السعودية</a>
     <a class="l" href="#about">عن الوطن</a>
+    <a class="l" href="#map">الخريطة</a>
     <a class="l" href="#days">العدّاد</a>
     <a class="l" href="#history">التاريخ</a>
     <a class="l" href="#heritage">التراث</a>
@@ -380,6 +480,11 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
     <a class="l" href="#quotes">المقولات</a>
     <a class="l" href="#letter">رسالتك</a>
     <a class="l" href="#pledge">العهد</a>
+    <button class="mode lang" id="lang-btn" type="button" aria-label="Switch language / تبديل اللغة" title="English / عربي">EN</button>
+    <button class="mode" id="mode-btn" type="button" aria-label="تبديل الوضع الليلي والنهاري" title="ليلي / نهاري">
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
   </div>
 </header>
 
@@ -447,6 +552,19 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
         <li>الرياض</li><li>مكة المكرمة</li><li>المدينة المنورة</li><li>القصيم</li><li>المنطقة الشرقية</li><li>عسير</li><li>تبوك</li><li>حائل</li><li>الحدود الشمالية</li><li>جازان</li><li>نجران</li><li>الباحة</li><li>الجوف</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <div class="kicker">الخريطة</div>
+    <h2>خريطة مناطق المملكة</h2>
+    <p class="lead">اضغط على أي منطقة لتعرف عاصمتها ومعلومة عنها.</p>
+    <div class="map-grid">
+      <div class="rmap" id="rmap" role="group" aria-label="مناطق المملكة على الخريطة"></div>
+      <div class="rpanel" id="rpanel" aria-live="polite"></div>
+    </div>
+    <p class="map-note">خريطة تقريبية بالمربعات توضح مواقع المناطق، ولا تمثل الحدود الفعلية.</p>
   </div>
 </section>
 
@@ -899,7 +1017,7 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
   <div class="wrap">
     <div class="kicker">رسالتك</div>
     <h2>اكتب رسالتك للوطن</h2>
-    <p class="lead">اكتب كلمتك، وستظهر لك بطاقة جميلة. الرسالة تبقى في صفحتك فقط، ولا تُرسل لأي جهة.</p>
+    <p class="lead">اكتب كلمتك، وستظهر لك بطاقة جميلة وتُضاف إلى جدار الكلمات أسفل النموذج. الرسالة تبقى في صفحتك فقط، ولا تُرسل لأي جهة.</p>
     <div class="letter-grid">
       <form id="letter-form" class="lform" novalidate>
         <div class="fld"><label for="l-name">اسمك</label><input id="l-name" name="name" type="text" maxlength="30" required autocomplete="off" placeholder="مثال: عبدالله"></div>
@@ -917,6 +1035,14 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
         </div>
         <p class="lempty" id="lempty">ستظهر بطاقتك هنا بعد كتابة الرسالة.</p>
       </div>
+    </div>
+    <h3 class="wall-title">كلمات من أبناء الوطن</h3>
+    <div class="wall" id="wall">
+      <article class="wcard"><div class="wq" aria-hidden="true">&ldquo;</div><p>وطني هو البيت الكبير الذي يحتضننا جميعاً. أحبّه بكل ما فيّ، وأعاهده أن أبقى وفيّاً له ما حييت.</p><div class="who"><span class="av" aria-hidden="true"><i style="font-style:normal">ش</i></span><b>شاهر السويل</b></div></article>
+      <article class="wcard"><div class="wq" aria-hidden="true">&ldquo;</div><p>شكراً يا وطن على الأمان الذي ننعم به، وعلى كل فرصة منحتنا إياها. حبّك في قلبي لا يتغيّر.</p><div class="who"><span class="av" aria-hidden="true"><i style="font-style:normal">أ</i></span><b>أسامة السبيعي</b></div></article>
+      <article class="wcard"><div class="wq" aria-hidden="true">&ldquo;</div><p>أفخر أنني سعودي، أنتمي إلى أرض الحرمين وإلى تاريخٍ عريق. دام عزّك يا وطن.</p><div class="who"><span class="av" aria-hidden="true"><i style="font-style:normal">ع</i></span><b>عبدالحكيم العبدالكريم</b></div></article>
+      <article class="wcard"><div class="wq" aria-hidden="true">&ldquo;</div><p>أحبّ هذه الأرض لأنها علّمتني معنى الانتماء. سأجتهد في دراستي لأرفع اسم بلادي.</p><div class="who"><span class="av" aria-hidden="true"><i style="font-style:normal">ع</i></span><b>عبدالله الغامدي</b></div></article>
+      <article class="wcard"><div class="wq" aria-hidden="true">&ldquo;</div><p>ولائي لقيادتي ووطني عهدٌ أجدّده كل يوم. حفظ الله المملكة وقيادتها وشعبها.</p><div class="who"><span class="av" aria-hidden="true"><i style="font-style:normal">ع</i></span><b>عبدالله الحيدري</b></div></article>
     </div>
   </div>
 </section>
@@ -968,16 +1094,27 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
   var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* language: Arabic (default) and English */
+  var LANG='ar',lastVow=-1;
+  try{LANG=localStorage.getItem('watan-lang')==='en'?'en':'ar'}catch(e){}
+  var EN={"دام عزّك يا وطن": "Long live your glory, O homeland", "وطني السعودية": "My Saudi Homeland", "عن الوطن": "About", "العدّاد": "Countdown", "التاريخ": "History", "التراث": "Heritage", "المعرض": "Gallery", "تراث حيّ": "Living heritage", "الأزياء": "Attire", "القادة": "Leaders", "الرؤية": "Vision", "اختبار": "Quiz", "مشاعرنا": "Feelings", "المقولات": "Quotes", "رسالتك": "Your letter", "العهد": "Pledge", "الخريطة": "Map", "بسم الله الرحمن الرحيم": "In the name of God, the Most Gracious, the Most Merciful", "المملكة العربية السعودية": "The Kingdom of Saudi Arabia", "وطنٌ نحبّه، وتاريخٌ نفخر به، وعهدٌ نجدّده كل يوم.": "A homeland we love, a history we are proud of, and a pledge we renew every day.", "ابدأ الرحلة": "Begin the journey", "عهد الولاء": "Pledge of loyalty", "عامًا من العزّ والتوحيد": "years of glory and unity", "منذ 23 سبتمبر 1932": "since 23 September 1932", "واليوم ذكرى التوحيد": "Today is the anniversary of unification", "أرضٌ في قلب العالم العربي": "A land at the heart of the Arab world", "تشغل المملكة العربية السعودية الجزء الأكبر من شبه الجزيرة العربية، ويحدّها البحر الأحمر غربًا والخليج العربي شرقًا. عاصمتها الرياض، ولغتها العربية، ودينها الإسلام، وعملتها الريال.": "Saudi Arabia occupies most of the Arabian Peninsula, bordered by the Red Sea to the west and the Arabian Gulf to the east. Its capital is Riyadh, its language is Arabic, its religion is Islam, and its currency is the riyal.", "هي موطن الحرمين الشريفين، ومهبط الوحي، وقبلة أكثر من مليار مسلم. وفيها اجتمعت قداسة المكان، وعراقة التاريخ، وطموح المستقبل.": "It is home to the Two Holy Mosques, the birthplace of revelation, and the direction of prayer for more than a billion Muslims. In it come together the sanctity of place, the depth of history and the ambition of the future.", "منطقة إدارية": "administrative regions", "مليون كم²": "million km²", "مساحة المملكة التقريبية": "Approximate area of the Kingdom", "مليون": "million", "عدد السكان حسب تعداد 2022": "Population, 2022 census", "الحرمان الشريفان: مكة المكرمة والمدينة المنورة": "The Two Holy Mosques: Makkah and Madinah", "مناطق المملكة الثلاث عشرة": "The Kingdom's thirteen regions", "الرياض": "Riyadh", "مكة المكرمة": "Makkah", "المدينة المنورة": "Madinah", "القصيم": "Qassim", "المنطقة الشرقية": "Eastern Province", "عسير": "Asir", "تبوك": "Tabuk", "حائل": "Hail", "الحدود الشمالية": "Northern Borders", "جازان": "Jazan", "نجران": "Najran", "الباحة": "Al-Baha", "الجوف": "Al-Jouf", "هل تعلم؟": "Did you know?", "معلومة أخرى": "Another fact", "كم باقي على فرحتنا؟": "How long until our celebration?", "عدّادان حيّان يحسبان الوقت المتبقي على يومين نعتزّ بهما، ويتحدّثان تلقائياً كل ثانية.": "Two live counters show the time left until two days we cherish, updating every second.", "اليوم الوطني": "National Day", "23 سبتمبر، ذكرى توحيد المملكة": "23 September, the anniversary of the Kingdom's unification", "يوم": "days", "ساعة": "hours", "دقيقة": "minutes", "ثانية": "seconds", "اليوم هو يوم الوطن! كل عام والمملكة بخير.": "Today is National Day! Happy holiday to the Kingdom.", "يوم التأسيس": "Founding Day", "22 فبراير، ذكرى تأسيس الدولة السعودية الأولى": "22 February, the anniversary of the founding of the First Saudi State", "اليوم هو يوم التأسيس! يوم بدينا.": "Today is Founding Day! Yawm Badina, the day we began.", "من الدرعية إلى اليوم": "From Diriyah to today", "قصة وطنٍ بُني على الإيمان والوحدة والصبر، وتعاقب على صناعته قادةٌ ورجالٌ آمنوا بأن هذه الأرض تستحق أن تكون وطنًا واحدًا.": "The story of a nation built on faith, unity and perseverance, shaped by leaders and men who believed this land deserved to be one homeland.", "1727م": "1727", "1824م": "1824", "1902م": "1902", "1932م": "1932", "1938م": "1938", "2016م": "2016", "2010م": "2010", "2020م": "2020", "2005م": "2005", "تأسيس الدولة السعودية الأولى": "Founding of the First Saudi State", "أسّسها الإمام محمد بن سعود في الدرعية. ونحتفي بهذه الذكرى كل عام في «يوم التأسيس»، الثاني والعشرين من فبراير.": "Imam Muhammad bin Saud founded it in Diriyah. We celebrate this anniversary every year on Founding Day, 22 February.", "قيام الدولة السعودية الثانية": "Establishment of the Second Saudi State", "أعاد الإمام تركي بن عبدالله بناء الدولة واتخذ الرياض عاصمةً لها، لتستمر الراية مرفوعة بعد ما مرّ بالبلاد من محن.": "Imam Turki bin Abdullah rebuilt the state and made Riyadh its capital, so the banner would keep flying after the hardships the country had endured.", "استعادة الرياض": "Recapture of Riyadh", "انطلق الملك عبدالعزيز في رحلة التوحيد، وبدأها باستعادة الرياض في الخامس من شوال عام 1319هـ.": "King Abdulaziz set out on the journey of unification, beginning with the recapture of Riyadh on 5 Shawwal 1319 AH.", "إعلان توحيد المملكة العربية السعودية": "Declaration of the unification of the Kingdom of Saudi Arabia", "بعد نحو ثلاثين عامًا من الجهاد والبناء، أعلن الملك عبدالعزيز توحيد البلاد باسم المملكة العربية السعودية في 23 سبتمبر، وهو اليوم الوطني.": "After about thirty years of struggle and building, King Abdulaziz announced the unification of the country as the Kingdom of Saudi Arabia on 23 September, which is National Day.", "اكتشاف النفط بكميات تجارية": "Discovery of oil in commercial quantities", "جاء الخير من باطن الأرض عبر بئر الدمام رقم 7، لتبدأ مرحلة جديدة من التنمية والبناء.": "Wealth came from beneath the earth through Dammam Well No. 7, opening a new era of development and construction.", "إطلاق رؤية السعودية 2030": "Launch of Saudi Vision 2030", "خطة طموحة لمستقبل وطنٍ حيوي واقتصادٍ مزدهر، يشارك في صنعها كل مواطن.": "An ambitious plan for a vibrant society and a thriving economy, which every citizen helps to shape.", "التراث والمكانة": "Heritage and stature", "كنوزٌ يعرفها العالم": "Treasures the world knows", "في أرضنا": "In our land stand", "المسجد الحرام": "the Sacred Mosque", "في مكة المكرمة و": "in Makkah, and", "المسجد النبوي": "the Prophet's Mosque", "في المدينة المنورة، تهوي إليهما أفئدة المسلمين من كل مكان. وشرفٌ لهذا الوطن أن يخدم ضيوف الرحمن.": "in Madinah, to which the hearts of Muslims yearn from everywhere. It is an honour for this nation to serve the guests of God.", "سنة التسجيل في اليونسكو": "Year inscribed by UNESCO", "الحِجر (مدائن صالح)": "Hegra (Mada'in Salih)", "أول موقع سعودي يُسجَّل في قائمة التراث العالمي لليونسكو.": "The first Saudi site inscribed on the UNESCO World Heritage List.", "حي الطريف في الدرعية": "At-Turaif District in Diriyah", "مهد الدولة السعودية الأولى، وشاهدٌ على بداية القصة.": "The cradle of the First Saudi State, and a witness to where the story began.", "جدة التاريخية": "Historic Jeddah", "بيوتها الحجازية العريقة ورواشينها تحكي عن بوابة الحرمين.": "Its old Hejazi houses and wooden roshan balconies tell of the gateway to the Two Holy Mosques.", "واحة الأحساء": "Al-Ahsa Oasis", "من أكبر واحات النخيل في العالم، وأرضٌ عُرفت بالخير منذ القدم.": "One of the largest palm oases in the world, a land known for its bounty since ancient times.", "لوحات من الوطن": "Paintings of the homeland", "أربع لوحات رسمتها بالكود (SVG) داخل الصفحة نفسها، تعبّر عن جمال المملكة بين الصحراء والتاريخ والمدن والبحر.": "Four paintings drawn in code (SVG) inside this very page, expressing the beauty of the Kingdom across desert, history, cities and sea.", "الصحراء والنخيل": "Desert and palms", "كرم الأرض وصبر أهلها.": "The generosity of the land and the patience of its people.", "الدرعية": "Diriyah", "مهد الدولة السعودية الأولى (رسم توضيحي).": "Cradle of the First Saudi State (illustration).", "مدن حديثة": "Modern cities", "طموحٌ يعلو كل يوم.": "Ambition that rises higher every day.", "البحر الأحمر": "The Red Sea", "ساحلٌ ممتد وبحرٌ يحكي عن التجّار والبحّارة.": "A long coastline and a sea that tells of merchants and sailors.", "عاداتٌ سجّلها العالم": "Traditions the world has recorded", "ست حكايات من التراث غير المادي، تتوارثها الأجيال وسجّلتها اليونسكو. اضغط على أي بطاقة لتنقلب وتظهر صورتها.": "Six stories of intangible heritage, passed down through generations and inscribed by UNESCO. Tap any card to flip it and see its picture.", "سنة التسجيل لدى اليونسكو": "Year inscribed by UNESCO", "القهوة العربية": "Arabic coffee", "رمزُ الكرم والضيافة، تُسكب في فناجين صغيرة للضيف.": "A symbol of generosity and hospitality, poured into small cups for the guest.", "اضغط لرؤية الصورة": "Tap to see the picture", "العرضة النجدية": "Najdi Ardah", "فنٌّ أدائي يجمع الشعر والطبول والسيوف، يُؤدّى في الأعياد والمناسبات الوطنية.": "A performing art that brings together poetry, drums and swords, performed at Eids and national occasions.", "القط العسيري": "Al-Qatt Al-Asiri", "زخرفة جدران البيوت في عسير، تتوارثها النساء بألوانٍ ونقوشٍ هندسية زاهية.": "The decoration of house walls in Asir, passed down by women in bright colours and geometric patterns.", "النخلة": "The palm tree", "شجرة الخير والعطاء، غذاءٌ وظلٌّ وحِرف، سُجّلت في ملفٍ مشترك مع دول أخرى.": "The tree of goodness and giving: food, shade and crafts. Inscribed in a joint file with other countries.", "السدو": "Sadu", "حِرفة نسج الصوف والوبر بخيوطٍ ملوّنة وزخارف هندسية، بملفٍ مشترك مع الكويت.": "The craft of weaving wool and hair with coloured threads and geometric patterns, in a joint file with Kuwait.", "الخط العربي": "Arabic calligraphy", "فنُّ الحروف الذي زيّن المصاحف والمساجد والمخطوطات، بملفٍ مشترك بين عدة دول عربية.": "The art of letters that adorned Qur'ans, mosques and manuscripts, in a joint file among several Arab countries.", "أزياءٌ تحكي هويتنا": "Attire that tells our identity", "لباس أهل المملكة يجمع الأصالة والذوق، وتتميّز كل منطقة بزيّها وزخارفها. هذي رسومات توضيحية مبسّطة.": "Dress in the Kingdom combines authenticity and taste, and each region is known for its own clothing and ornament. These are simplified illustrations.", "الثوب والشماغ": "The thobe and shemagh", "لباس الرجل اليومي، يُرتدى معه الشماغ أو الغترة ويُثبَّت بالعقال.": "Men's everyday dress, worn with the shemagh or ghutra and held in place by the agal.", "البشت": "The bisht", "عباءة رجالية فاخرة تُلبس فوق الثوب في الأعياد والأعراس والمناسبات الرسمية.": "A fine men's cloak worn over the thobe at Eids, weddings and official occasions.", "الثوب المطرّز": "The embroidered dress", "تتميّز كل منطقة بتطريزها وألوانها، وتشتهر ثياب الجنوب بألوانها الزاهية.": "Each region is distinguished by its embroidery and colours, and the dresses of the south are known for their bright colours.", "الحلي التقليدية": "Traditional jewellery", "فضة وذهب وخرز، تزيّن المرأة في المناسبات وتحمل نقوشاً تراثية.": "Silver, gold and beads adorn women at celebrations, carrying heritage patterns.", "قادةٌ بنوا الوطن": "Leaders who built the nation", "منذ التوحيد، تعاقب على حكم المملكة سبعة ملوك، حملوا الأمانة وخدموا الحرمين الشريفين والشعب.": "Since unification, seven kings have ruled the Kingdom, carrying the trust and serving the Two Holy Mosques and the people.", "ملوك المملكة العربية السعودية منذ التوحيد": "Kings of Saudi Arabia since unification", "الملك": "King", "بداية الحكم": "Reign began", "نهاية الحكم": "Reign ended", "المدة (سنة)": "Years", "الملك عبدالعزيز بن عبدالرحمن آل سعود": "King Abdulaziz bin Abdulrahman Al Saud", "المؤسس": "Founder", "الملك سعود بن عبدالعزيز": "King Saud bin Abdulaziz", "الملك فيصل بن عبدالعزيز": "King Faisal bin Abdulaziz", "الملك خالد بن عبدالعزيز": "King Khalid bin Abdulaziz", "الملك فهد بن عبدالعزيز": "King Fahd bin Abdulaziz", "الملك عبدالله بن عبدالعزيز": "King Abdullah bin Abdulaziz", "الملك سلمان بن عبدالعزيز": "King Salman bin Abdulaziz", "مستمر": "Ongoing", "رحم الله من مضى منهم، وحفظ الله قيادتنا وبلادنا وشعبنا.": "May God have mercy on those who have passed, and protect our leadership, our country and our people.", "المستقبل": "The future", "رؤية السعودية 2030": "Saudi Vision 2030", "لا يكتفي الوطن بأمجاد الماضي، فهو يبني اليوم ما سنفخر به غدًا. أُطلقت الرؤية في أبريل 2016، وتقوم على ثلاث ركائز.": "The nation is not content with the glories of the past; it builds today what we will be proud of tomorrow. The Vision was launched in April 2016 and rests on three pillars.", "مجتمع حيوي": "A vibrant society", "جذوره راسخة في قيمنا وهويتنا، وفيه حياة جيدة وبيئة جاذبة لأهله وزواره.": "Its roots are firm in our values and identity, with a good quality of life and an attractive environment for residents and visitors.", "اقتصاد مزدهر": "A thriving economy", "فرص عمل للجميع، وتنويع لمصادر الدخل، وتعليم يواكب احتياجات المستقبل.": "Job opportunities for all, diversified sources of income, and education that meets the needs of the future.", "وطن طموح": "An ambitious nation", "حكومة فاعلة، ومسؤولية يتشاركها المواطن والقطاعان العام والخاص.": "An effective government and a responsibility shared by citizens and by the public and private sectors.", "وأنت أيها الطالب جزء من هذه الرؤية: بتعلّمك، وإتقانك، وأخلاقك.": "And you, student, are part of this vision: through your learning, your mastery and your character.", "كم تعرف عن وطنك؟": "How well do you know your homeland?", "عشرة أسئلة من كل ما قرأته في هذا الموقع. جرّب نفسك!": "Ten questions from everything you read on this site. Test yourself!", "من القلب": "From the heart", "ماذا يعني لنا الوطن؟": "What does the homeland mean to us?", "اختر شعورًا واقرأ ما يقوله القلب.": "Choose a feeling and read what the heart says.", "حبّ": "Love", "امتنان": "Gratitude", "فخر": "Pride", "ولاء": "Loyalty", "أحبّك يا وطني كما يحبّ الطفل بيته الأول: بلا شرط ولا سبب. في ترابك خطوتُ أولى خطواتي، وتحت سمائك كبرت أحلامي، وفي كل زاوية منك ذكرى تناديني. أحبّك في هدوء صباحاتك، وفي زحام مدنك، وفي سكون صحرائك حين تحكي لنا قصص الأجداد.": "I love you, my homeland, as a child loves his first home: without condition or reason. On your soil I took my first steps, under your sky my dreams grew, and in every corner of you a memory calls to me. I love you in the calm of your mornings, in the bustle of your cities, and in the stillness of your desert when it tells us the stories of our forefathers.", "شكرًا يا وطن. شكرًا لأنك منحتنا الأمان فنمنا مطمئنين، ومنحتنا التعليم فانفتحت أمامنا الكتب، ومنحتنا الفرصة فمددنا أيدينا نحو المستقبل. شكرًا لقائدٍ سهر، وجنديٍّ حمى، ومعلّمٍ أعطى، ووالدين ربّوا أجيالًا تعرف قيمة هذه الأرض.": "Thank you, homeland. Thank you for giving us safety so we slept in peace, for giving us education so books opened before us, and for giving us opportunity so we reached out our hands to the future. Thank you to a leader who stayed awake, a soldier who protected, a teacher who gave, and parents who raised generations that know the worth of this land.", "أفتخر بأنني أنتمي إلى أرضٍ فيها الحرمان الشريفان، وإلى تاريخٍ بدأ من الدرعية ووصل إلى رؤيةٍ تصنع المستقبل. أفتخر بأن اسم بلادي يُذكر في العالم باحترام، وبأن أبناءها يحملون الطموح في صدورهم والعلم في أيديهم.": "I am proud to belong to a land that holds the Two Holy Mosques, and to a history that began in Diriyah and arrived at a vision that shapes the future. I am proud that my country's name is mentioned in the world with respect, and that its children carry ambition in their hearts and knowledge in their hands.", "ولائي لك يا وطني عهدٌ لا يتغير بتغير الأيام. أقف مع قيادتي، وأحفظ وحدة صفّنا، وأبذل جهدي في دراستي وعملي، وأجعل سلوكي في كل مكان صورةً تشرّف اسم السعودية. حفظ الله بلادنا وقيادتها وشعبها.": "My loyalty to you, my homeland, is a pledge that does not change as the days change. I stand with my leadership, I protect the unity of our ranks, I give my best in my studies and my work, and I make my conduct everywhere an image that honours the name of Saudi Arabia. May God protect our country, its leadership and its people.", "مقولات": "Quotes", "كلماتٌ عن الوطن": "Words about the homeland", "همّة السعوديين مثل جبل طويق، لن تنكسر إلا إذا انهدّ هذا الجبل.": "The determination of the Saudis is like Mount Tuwaiq; it will not break unless this mountain collapses.", "ولي العهد الأمير محمد بن سلمان": "Crown Prince Mohammed bin Salman", "الوطن ليس مكانًا نسكنه، بل معنى يسكننا.": "The homeland is not a place we live in, but a meaning that lives in us.", "من وحي الوطن": "Inspired by the homeland", "في السعودية تجتمع قداسة المكان بعراقة التاريخ وطموح المستقبل.": "In Saudi Arabia the sanctity of place meets the depth of history and the ambition of the future.", "من أحبّ وطنه عمّره بعلمه وأخلاقه قبل أن يرفع له الشعارات.": "Whoever loves his homeland builds it with his knowledge and character before raising slogans for it.", "نحن أبناء أرضٍ توحّدت بعد جهدٍ وتضحية، فلنحفظ وحدتها بكل ما نملك.": "We are the children of a land that united after effort and sacrifice, so let us protect its unity with all we have.", "ما أجمل أن تعود إلى أرضك فتجد فيها اسمك ووجوه أهلك.": "How beautiful it is to return to your land and find in it your name and the faces of your family.", "يوم بدينا.": "Yawm Badina (the day we began).", "شعار يوم التأسيس": "Founding Day slogan", "اكتب رسالتك للوطن": "Write your letter to the homeland", "اكتب كلمتك، وستظهر لك بطاقة جميلة وتُضاف إلى جدار الكلمات أسفل النموذج. الرسالة تبقى في صفحتك فقط، ولا تُرسل لأي جهة.": "Write your words and a beautiful card will appear, then be added to the wall of words below the form. The message stays on your page only and is not sent anywhere.", "اسمك": "Your name", "منطقتك": "Your region", "اختر منطقتك": "Choose your region", "رسالتك للوطن": "Your letter to the homeland", "أنشئ البطاقة": "Create the card", "رسالة إلى الوطن": "A letter to the homeland", "من": "From", "ستظهر بطاقتك هنا بعد كتابة الرسالة.": "Your card will appear here after you write your message.", "كلمات من أبناء الوطن": "Words from the nation's sons", "وطني هو البيت الكبير الذي يحتضننا جميعاً. أحبّه بكل ما فيّ، وأعاهده أن أبقى وفيّاً له ما حييت.": "My homeland is the big house that embraces us all. I love it with all that is in me, and I promise to remain faithful to it as long as I live.", "ش": "S", "شاهر السويل": "Shaher Al-Suwail", "شكراً يا وطن على الأمان الذي ننعم به، وعلى كل فرصة منحتنا إياها. حبّك في قلبي لا يتغيّر.": "Thank you, homeland, for the safety we enjoy and for every opportunity you have given us. My love for you in my heart never changes.", "أ": "O", "أسامة السبيعي": "Osama Al-Subaie", "أفخر أنني سعودي، أنتمي إلى أرض الحرمين وإلى تاريخٍ عريق. دام عزّك يا وطن.": "I am proud to be Saudi, to belong to the land of the Two Holy Mosques and to an ancient history. Long live your glory, O homeland.", "ع": "A", "عبدالحكيم العبدالكريم": "Abdulhakim Al-Abdulkarim", "أحبّ هذه الأرض لأنها علّمتني معنى الانتماء. سأجتهد في دراستي لأرفع اسم بلادي.": "I love this land because it taught me the meaning of belonging. I will work hard in my studies to raise my country's name.", "عبدالله الغامدي": "Abdullah Al-Ghamdi", "ولائي لقيادتي ووطني عهدٌ أجدّده كل يوم. حفظ الله المملكة وقيادتها وشعبها.": "My loyalty to my leadership and my homeland is a pledge I renew every day. May God protect the Kingdom, its leadership and its people.", "عبدالله الحيدري": "Abdullah Al-Haidari", "الولاء": "Loyalty", "عهدٌ نجدّده كل يوم": "A pledge we renew every day", "أن أحفظ ديني ووطني، وأعتزّ بهما.": "To safeguard my faith and my homeland, and to cherish them both.", "أن أطيع قيادتي، وأحافظ على وحدة صفّنا.": "To obey my leadership and protect the unity of our ranks.", "أن أتعلّم وأعمل بإتقان، لأُسهم في نهضة بلادي.": "To learn and work with excellence, so I contribute to my country's renaissance.", "أن أحافظ على مقدّرات الوطن وأرضه ونظافة شوارعه.": "To protect the homeland's resources and land, and keep its streets clean.", "أن أمثّل السعودية بأخلاقي أينما كنت.": "To represent Saudi Arabia with my character wherever I am.", "أعاهد الله ثم وطني": "I pledge to God, then to my homeland", "اضغط على الزر لتجديد العهد.": "Press the button to renew the pledge.", "المملكة العربية السعودية، أرض الحرمين ومهد الوحدة والطموح.": "Saudi Arabia, land of the Two Holy Mosques and cradle of unity and ambition.", "شارك الموقع": "Share the site", "إعداد الطالب:": "Prepared by student:", "مشروع الوحدة الرابعة: البرمجة بلغة ترميز النص التشعبي HTML": "Unit 4 project: Programming with HyperText Markup Language (HTML)", "تبديل الوضع الليلي والنهاري": "Toggle light and dark mode", "ليلي / نهاري": "Dark / light", "عمر المملكة منذ التوحيد": "Age of the Kingdom since unification", "كثبان رملية ونخلة عند الغروب": "Sand dunes and a palm tree at sunset", "رسم توضيحي لقلعة طينية على الطراز النجدي": "Illustration of a mud-brick fortress in the Najdi style", "مدينة حديثة بأبراجها في الليل": "A modern city with its towers at night", "سفينة شراعية على البحر الأحمر عند الغروب": "A sailing boat on the Red Sea at sunset", "دلّة قهوة عربية يتصاعد منها البخار": "An Arabic coffee pot with steam rising", "القهوة العربية، اضغط لرؤية الصورة": "Arabic coffee, tap to see the picture", "العرضة النجدية، اضغط لرؤية الصورة": "Najdi Ardah, tap to see the picture", "القط العسيري، اضغط لرؤية الصورة": "Al-Qatt Al-Asiri, tap to see the picture", "النخلة، اضغط لرؤية الصورة": "The palm tree, tap to see the picture", "السدو، اضغط لرؤية الصورة": "Sadu, tap to see the picture", "الخط العربي، اضغط لرؤية الصورة": "Arabic calligraphy, tap to see the picture", "رجل بالثوب والشماغ والعقال": "A man in a thobe, shemagh and agal", "رجل بالبشت فوق الثوب": "A man wearing a bisht over a thobe", "ثوب نسائي مطرّز بألوان زاهية": "A woman's embroidered dress in bright colours", "حلي تقليدية من الفضة والذهب": "Traditional jewellery in silver and gold", "مشاعر الوطن": "Feelings for the homeland", "مثال: عبدالله": "e.g. Abdullah", "اكتب ما يقوله قلبك للوطن...": "Write what your heart says to the homeland...", "رابط الموقع": "Site link", "خريطة مناطق المملكة": "Map of the Kingdom's regions", "اضغط على أي منطقة لتعرف عاصمتها ومعلومة عنها.": "Tap any region to learn its capital and a fact about it.", "خريطة تقريبية بالمربعات توضح مواقع المناطق، ولا تمثل الحدود الفعلية.": "An approximate tile map showing where the regions lie; it does not show the actual borders.", "الربع الخالي": "The Empty Quarter", "العاصمة:": "Capital:", "مناطق المملكة على الخريطة": "The Kingdom's regions on the map", "بريدة": "Buraydah", "الدمام": "Dammam", "أبها": "Abha", "عرعر": "Arar", "سكاكا": "Sakaka", "جدة": "Jeddah", "أكبر مدن المملكة وعاصمتها، وفي أطرافها الدرعية مهد الدولة السعودية الأولى.": "The Kingdom's largest city and its capital; on its outskirts lies Diriyah, cradle of the First Saudi State.", "فيها المسجد الحرام، وتضم أيضاً جدة والطائف.": "Home to the Sacred Mosque; the region also includes Jeddah and Taif.", "فيها المسجد النبوي، وتضم العلا التي فيها الحِجر (مدائن صالح).": "Home to the Prophet's Mosque; the region also includes AlUla, where Hegra (Mada'in Salih) lies.", "تشتهر بالتمور وبواحات النخيل الواسعة.": "Famous for its dates and wide palm oases.", "أكبر مناطق المملكة مساحةً، وتضم الأحساء والدمام والظهران والخبر.": "The Kingdom's largest region by area; it includes Al-Ahsa, Dammam, Dhahran and Khobar.", "مرتفعات جبلية معتدلة في الصيف، وفيها فن القط العسيري.": "Mountain highlands with mild summers, and the home of the Al-Qatt Al-Asiri art.", "في شمال غرب المملكة، وتطل على البحر الأحمر، وفيها مشروع نيوم.": "In the north-west, overlooking the Red Sea, and home to the NEOM project.", "تشتهر بجبلي أجا وسلمى.": "Famous for the Aja and Salma mountains.", "تقع في أقصى شمال المملكة.": "Located in the far north of the Kingdom.", "في الجنوب الغربي على ساحل البحر الأحمر، وتشتهر بالبن الخولاني.": "In the south-west on the Red Sea coast, known for Khawlani coffee.", "في الجنوب، وفيها منطقة حمى الثقافية المسجّلة في اليونسكو.": "In the south, home to the Himā Cultural Area inscribed by UNESCO.", "أصغر مناطق المملكة مساحةً، وتشتهر بغاباتها وأجوائها المعتدلة.": "The Kingdom's smallest region by area, known for its forests and mild climate.", "تشتهر بزراعة الزيتون.": "Known for its olive farming.", "تُعدّ المملكة العربية السعودية أكبر دولة في شبه الجزيرة العربية، وتطلّ على البحر الأحمر غرباً والخليج العربي شرقاً.": "Saudi Arabia is the largest country on the Arabian Peninsula, bordered by the Red Sea to the west and the Arabian Gulf to the east.", "علم المملكة يحمل شهادة التوحيد وسيفاً، ولا يُنكَّس أبداً.": "The Kingdom's flag bears the Shahada and a sword, and it is never lowered to half-mast.", "الدرعية، مهد الدولة السعودية الأولى، تقع على أطراف مدينة الرياض.": "Diriyah, cradle of the First Saudi State, lies on the outskirts of Riyadh.", "الربع الخالي، الذي يمتد جزء كبير منه داخل المملكة، من أكبر الصحاري الرملية المتصلة في العالم.": "The Empty Quarter, a large part of which extends inside the Kingdom, is one of the largest continuous sand deserts in the world.", "واحة الأحساء من أكبر واحات النخيل في العالم، وهي مسجّلة في قائمة اليونسكو للتراث العالمي.": "Al-Ahsa Oasis is one of the largest palm oases in the world, and is inscribed on the UNESCO World Heritage List.", "أصبح «يوم التأسيس» إجازة رسمية في المملكة منذ عام 2022م.": "“Founding Day” has been an official holiday in the Kingdom since 2022.", "القهوة العربية سُجّلت في قائمة اليونسكو للتراث الثقافي غير المادي عام 2015م.": "Arabic coffee was inscribed on UNESCO's list of the Intangible Cultural Heritage in 2015.", "الحِجر (مدائن صالح) هو أول موقع سعودي يُسجَّل في قائمة التراث العالمي، وذلك عام 2008م.": "Hegra (Mada'in Salih) is the first Saudi site inscribed on the World Heritage List, in 2008.", "جبل طويق يمتد مئات الكيلومترات وسط المملكة، وقد صار رمزاً لقوة همّة السعوديين.": "Mount Tuwaiq stretches for hundreds of kilometres through the centre of the Kingdom, and has become a symbol of the Saudis' strong determination.", "انسخ الرابط من المربع وأرسله لمن تحب.": "Copy the link from the box and send it to whoever you like.", "تم نسخ الرابط. شاركه مع أصدقائك!": "Link copied. Share it with your friends!", "في أي عام أُعلن توحيد المملكة العربية السعودية؟": "In what year was the unification of the Kingdom of Saudi Arabia declared?", "أعلن الملك عبدالعزيز التوحيد في 23 سبتمبر 1932م.": "King Abdulaziz declared the unification on 23 September 1932.", "ما عاصمة المملكة العربية السعودية؟": "What is the capital of Saudi Arabia?", "الرياض هي العاصمة.": "Riyadh is the capital.", "من مؤسس المملكة العربية السعودية؟": "Who founded the Kingdom of Saudi Arabia?", "الملك فيصل": "King Faisal", "الملك سعود": "King Saud", "الملك عبدالعزيز": "King Abdulaziz", "الإمام تركي بن عبدالله": "Imam Turki bin Abdullah", "الملك عبدالعزيز بن عبدالرحمن آل سعود، موحّد المملكة ومؤسسها.": "King Abdulaziz bin Abdulrahman Al Saud, the unifier and founder of the Kingdom.", "كم عدد المناطق الإدارية في المملكة؟": "How many administrative regions does the Kingdom have?", "في المملكة 13 منطقة إدارية.": "The Kingdom has 13 administrative regions.", "ما أول موقع سعودي سُجّل في قائمة التراث العالمي لليونسكو؟": "What was the first Saudi site inscribed on UNESCO's World Heritage List?", "حي الطريف": "At-Turaif District", "سُجّل الحِجر عام 2008م.": "Hegra was inscribed in 2008.", "في أي عام أُطلقت رؤية السعودية 2030؟": "In what year was Saudi Vision 2030 launched?", "أُطلقت الرؤية في أبريل 2016م.": "The Vision was launched in April 2016.", "ما تاريخ اليوم الوطني السعودي؟": "What is the date of Saudi National Day?", "22 فبراير": "22 February", "23 سبتمبر": "23 September", "1 يناير": "1 January", "5 شوال": "5 Shawwal", "اليوم الوطني هو 23 سبتمبر، ذكرى التوحيد.": "National Day is 23 September, the anniversary of unification.", "ما تاريخ يوم التأسيس؟": "What is the date of Founding Day?", "22 مارس": "22 March", "1 مايو": "1 May", "يوم التأسيس هو 22 فبراير، ذكرى تأسيس الدولة السعودية الأولى عام 1727م.": "Founding Day is 22 February, the anniversary of the founding of the First Saudi State in 1727.", "من أسّس الدولة السعودية الأولى؟": "Who founded the First Saudi State?", "الإمام محمد بن سعود": "Imam Muhammad bin Saud", "الملك فهد": "King Fahd", "الملك خالد": "King Khalid", "أسّسها الإمام محمد بن سعود في الدرعية.": "Imam Muhammad bin Saud founded it in Diriyah.", "في أي منطقة تقع واحة الأحساء؟": "In which region is Al-Ahsa Oasis located?", "تقع الأحساء في المنطقة الشرقية.": "Al-Ahsa is located in the Eastern Province.", "ممتاز! أنت تعرف وطنك حق المعرفة.": "Excellent! You know your homeland well.", "رائع! معلوماتك قوية عن بلادك.": "Great! Your knowledge of your country is strong.", "جيد! راجع الموقع وحاول مرة أخرى.": "Good! Review the site and try again.", "اقرأ الموقع من جديد ثم أعد المحاولة، وستنجح.": "Read the site again and retry, and you will succeed.", "إعادة الاختبار": "Retake the quiz", "عرض النتيجة": "Show result", "السؤال التالي": "Next question", "إجابة صحيحة!": "Correct!", "الإجابة الصحيحة:": "The correct answer:", "النتيجة:": "Score:", "عبّئ الاسم والمنطقة والرسالة أولاً.": "Please fill in your name, region and message first.", "لبّيك يا وطن. عهدٌ نجدّده كل يوم: دام عزّك ودام أهلك.": "At your service, O homeland. A pledge we renew every day: long live your glory and your people.", "نعاهدك أن نبقى أوفياء، وأن نبني لك كما بنى الأوائل.": "We pledge to remain faithful, and to build for you as the early ones did.", "حفظ الله بلادنا وقيادتنا وشعبنا، ودام الوطن عزيزًا.": "May God protect our country, our leadership and our people, and may the homeland remain proud.", "وطني، أنت الأمان وأنت الفخر، وعهدي لك لا يتغير.": "My homeland, you are safety and pride, and my pledge to you never changes."};
+  var swapped=[],attrSwapped=[];
+  function T(s){return LANG==='en'&&Object.prototype.hasOwnProperty.call(EN,s)?EN[s]:s}
+
   /* live age since unification (23 Sept 1932) */
-  try{
-    var n=new Date();
-    var today=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate());
-    var y=n.getFullYear()-1932;
-    if(today<Date.UTC(n.getFullYear(),8,23)) y--;
-    var d=Math.round((today-Date.UTC(1932+y,8,23))/864e5);
-    $('#age-years').textContent=y;
-    $('#age-days').textContent=d===0?'واليوم ذكرى التوحيد':'و '+d+' يومًا منذ 23 سبتمبر 1932';
-  }catch(e){}
+  function renderAge(){
+    try{
+      var n=new Date();
+      var today=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate());
+      var y=n.getFullYear()-1932;
+      if(today<Date.UTC(n.getFullYear(),8,23)) y--;
+      var d=Math.round((today-Date.UTC(1932+y,8,23))/864e5);
+      $('#age-years').textContent=y;
+      var en=LANG==='en';
+      $('#age-days').textContent=d===0?T('واليوم ذكرى التوحيد'):(en?'and '+d+' days since 23 September 1932':'و '+d+' يومًا منذ 23 سبتمبر 1932');
+    }catch(e){}
+  }
+  renderAge();
 
   /* progress bar */
   var bar=$('#progress');
@@ -1010,16 +1147,19 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
   }
 
   /* Hijri and Gregorian date */
-  try{
-    var now0=new Date();
-    var hj=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now0);
-    var gr=new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'}).format(now0);
-    var db=$('#datebar');
-    var s1=document.createElement('span'),dot=document.createElement('i'),s2=document.createElement('span');
-    s1.textContent=hj;s2.textContent=gr;
-    db.appendChild(s1);db.appendChild(dot);db.appendChild(s2);
-    db.hidden=false;
-  }catch(e){}
+  function renderDate(){
+    try{
+      var now0=new Date(),en=LANG==='en';
+      var hj=new Intl.DateTimeFormat(en?'en-u-ca-islamic-umalqura-nu-latn':'ar-SA-u-ca-islamic-umalqura-nu-latn',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now0);
+      var gr=new Intl.DateTimeFormat(en?'en-GB-u-ca-gregory':'ar-SA-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'}).format(now0);
+      var db=$('#datebar');db.textContent='';
+      var s1=document.createElement('span'),dot=document.createElement('i'),s2=document.createElement('span');
+      s1.textContent=hj;s2.textContent=gr;
+      db.appendChild(s1);db.appendChild(dot);db.appendChild(s2);
+      db.hidden=false;
+    }catch(e){}
+  }
+  renderDate();
 
   /* countdowns to National Day and Founding Day */
   function pad(v){return v<10?'0'+v:''+v}
@@ -1050,6 +1190,78 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
     });
   });
 
+  /* light / dark mode */
+  var mb=$('#mode-btn'),root=document.documentElement;
+  if(mb){
+    mb.addEventListener('click',function(){
+      var light=root.getAttribute('data-mode')==='light';
+      if(light) root.removeAttribute('data-mode'); else root.setAttribute('data-mode','light');
+      try{localStorage.setItem('watan-mode',light?'dark':'light')}catch(e){}
+    });
+  }
+
+  /* splash */
+  var sp=$('#splash');
+  if(sp){
+    var seen=false;
+    try{seen=sessionStorage.getItem('watan-splash')==='1';sessionStorage.setItem('watan-splash','1')}catch(e){}
+    function killSplash(){if(sp&&sp.parentNode){sp.parentNode.removeChild(sp)}sp=null}
+    if(seen||reduce) killSplash(); else{
+      sp.addEventListener('click',killSplash);
+      setTimeout(killSplash,2600);
+    }
+  }
+
+  /* scroll reveal */
+  if('IntersectionObserver' in window&&!reduce){
+    var targets=$$('main>section:not(.hero)>.wrap>*');
+    if(targets.length){
+      root.classList.add('rv-on');
+      var ro=new IntersectionObserver(function(es){
+        es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target)}});
+      },{threshold:.04,rootMargin:'0px 0px -6% 0px'});
+      targets.forEach(function(t){t.classList.add('rv');ro.observe(t)});
+      setTimeout(function(){targets.forEach(function(t){var r=t.getBoundingClientRect();if(r.top<window.innerHeight)t.classList.add('in')})},1500);
+    }
+  }
+
+  /* region map */
+  var MAPD=[
+    {n:'تبوك',cap:'تبوك',f:'في شمال غرب المملكة، وتطل على البحر الأحمر، وفيها مشروع نيوم.',c:'1',r:'1'},
+    {n:'الجوف',cap:'سكاكا',f:'تشتهر بزراعة الزيتون.',c:'2',r:'1'},
+    {n:'الحدود الشمالية',cap:'عرعر',f:'تقع في أقصى شمال المملكة.',c:'3',r:'1'},
+    {n:'المدينة المنورة',cap:'المدينة المنورة',f:'فيها المسجد النبوي، وتضم العلا التي فيها الحِجر (مدائن صالح).',c:'1',r:'2'},
+    {n:'حائل',cap:'حائل',f:'تشتهر بجبلي أجا وسلمى.',c:'2',r:'2'},
+    {n:'القصيم',cap:'بريدة',f:'تشتهر بالتمور وبواحات النخيل الواسعة.',c:'3',r:'2'},
+    {n:'المنطقة الشرقية',cap:'الدمام',f:'أكبر مناطق المملكة مساحةً، وتضم الأحساء والدمام والظهران والخبر.',c:'4 / 6',r:'2 / 4'},
+    {n:'مكة المكرمة',cap:'مكة المكرمة',f:'فيها المسجد الحرام، وتضم أيضاً جدة والطائف.',c:'1',r:'3'},
+    {n:'الرياض',cap:'الرياض',f:'أكبر مدن المملكة وعاصمتها، وفي أطرافها الدرعية مهد الدولة السعودية الأولى.',c:'2 / 4',r:'3'},
+    {n:'الباحة',cap:'الباحة',f:'أصغر مناطق المملكة مساحةً، وتشتهر بغاباتها وأجوائها المعتدلة.',c:'1',r:'4'},
+    {n:'عسير',cap:'أبها',f:'مرتفعات جبلية معتدلة في الصيف، وفيها فن القط العسيري.',c:'2',r:'4'},
+    {n:'نجران',cap:'نجران',f:'في الجنوب، وفيها منطقة حمى الثقافية المسجّلة في اليونسكو.',c:'3',r:'4'},
+    {n:'جازان',cap:'جازان',f:'في الجنوب الغربي على ساحل البحر الأحمر، وتشتهر بالبن الخولاني.',c:'1',r:'5'}
+  ];
+  var rmap=$('#rmap'),rpanel=$('#rpanel'),msel=8;
+  function renderMap(focusIdx){
+    if(!rmap) return;
+    rmap.textContent='';
+    MAPD.forEach(function(d,i){
+      var b=el('button','rt',T(d.n));b.type='button';
+      b.style.gridColumn=d.c;b.style.gridRow=d.r;
+      b.setAttribute('aria-pressed',i===msel?'true':'false');
+      b.addEventListener('click',function(){msel=i;renderMap(i)});
+      rmap.appendChild(b);
+    });
+    var q=el('div','rq',T('الربع الخالي'));q.style.gridColumn='4 / 6';q.style.gridRow='4 / 6';rmap.appendChild(q);
+    var d=MAPD[msel];
+    rpanel.textContent='';
+    rpanel.appendChild(el('h3',null,T(d.n)));
+    rpanel.appendChild(el('div','cap',T('العاصمة:')+' '+T(d.cap)));
+    rpanel.appendChild(el('p','fx',T(d.f)));
+    if(typeof focusIdx==='number') rmap.children[focusIdx].focus();
+  }
+  renderMap();
+
   /* did you know */
   var FACTS=[
     'تُعدّ المملكة العربية السعودية أكبر دولة في شبه الجزيرة العربية، وتطلّ على البحر الأحمر غرباً والخليج العربي شرقاً.',
@@ -1063,7 +1275,7 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
     'جبل طويق يمتد مئات الكيلومترات وسط المملكة، وقد صار رمزاً لقوة همّة السعوديين.'
   ];
   var dt=$('#dyk-text'),db2=$('#dyk-btn'),di=Math.floor(Math.random()*FACTS.length);
-  function showFact(){dt.textContent=FACTS[di]}
+  function showFact(){dt.textContent=T(FACTS[di])}
   if(dt){showFact();db2.addEventListener('click',function(){di=(di+1)%FACTS.length;showFact()})}
 
   /* share button */
@@ -1073,7 +1285,7 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
       var url=location.href.split('#')[0];
       function fallback(){
         su.value=url;su.hidden=false;su.focus();su.select();
-        sm.textContent='انسخ الرابط من المربع وأرسله لمن تحب.';
+        sm.textContent=T('انسخ الرابط من المربع وأرسله لمن تحب.');
       }
       if(navigator.share){
         navigator.share({title:document.title,url:url}).catch(function(){});
@@ -1081,7 +1293,7 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
       }
       if(navigator.clipboard&&navigator.clipboard.writeText){
         navigator.clipboard.writeText(url).then(function(){
-          sm.textContent='تم نسخ الرابط. شاركه مع أصدقائك!';su.hidden=true;
+          sm.textContent=T('تم نسخ الرابط. شاركه مع أصدقائك!');su.hidden=true;
         }).catch(fallback);
       }else fallback();
     });
@@ -1108,25 +1320,25 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
       var r=el('div','qres');
       r.appendChild(el('div','sc gold-text',qs+' / '+QZ.length));
       var msg=qs===QZ.length?'ممتاز! أنت تعرف وطنك حق المعرفة.':qs>=7?'رائع! معلوماتك قوية عن بلادك.':qs>=4?'جيد! راجع الموقع وحاول مرة أخرى.':'اقرأ الموقع من جديد ثم أعد المحاولة، وستنجح.';
-      r.appendChild(el('p',null,msg));
-      var again=el('button','btn solid','إعادة الاختبار');again.type='button';
+      r.appendChild(el('p',null,T(msg)));
+      var again=el('button','btn solid',T('إعادة الاختبار'));again.type='button';
       again.addEventListener('click',function(){qi=0;qs=0;qRender()});
       r.appendChild(again);qbox.appendChild(r);return;
     }
     var q=QZ[qi],meta=el('div','qmeta');
-    meta.appendChild(el('span',null,'السؤال '+(qi+1)+' من '+QZ.length));
-    meta.appendChild(el('span',null,'النتيجة: '+qs));
+    meta.appendChild(el('span',null,LANG==='en'?'Question '+(qi+1)+' of '+QZ.length:'السؤال '+(qi+1)+' من '+QZ.length));
+    meta.appendChild(el('span',null,T('النتيجة:')+' '+qs));
     qbox.appendChild(meta);
     var bar=el('div','qbar'),fill=document.createElement('i');fill.style.width=(qi/QZ.length*100)+'%';bar.appendChild(fill);qbox.appendChild(bar);
-    qbox.appendChild(el('div','qq',q.q));
+    qbox.appendChild(el('div','qq',T(q.q)));
     var wrap=el('div','qopts'),fb=el('div','qfb'),btns=[];
     q.o.forEach(function(t,idx){
-      var b=el('button','qopt',t);b.type='button';btns.push(b);
+      var b=el('button','qopt',T(t));b.type='button';btns.push(b);
       b.addEventListener('click',function(){
         btns.forEach(function(x){x.disabled=true});
-        if(idx===q.a){b.classList.add('ok');qs++;fb.textContent='إجابة صحيحة! '+q.e}
-        else{b.classList.add('bad');btns[q.a].classList.add('ok');fb.textContent='الإجابة الصحيحة: '+q.o[q.a]+'. '+q.e}
-        var nx=el('button','btn qnext',qi===QZ.length-1?'عرض النتيجة':'السؤال التالي');nx.type='button';
+        if(idx===q.a){b.classList.add('ok');qs++;fb.textContent=T('إجابة صحيحة!')+' '+T(q.e)}
+        else{b.classList.add('bad');btns[q.a].classList.add('ok');fb.textContent=T('الإجابة الصحيحة:')+' '+T(q.o[q.a])+'. '+T(q.e)}
+        var nx=el('button','btn qnext',T(qi===QZ.length-1?'عرض النتيجة':'السؤال التالي'));nx.type='button';
         nx.addEventListener('click',function(){qi++;qRender();var t=$('#quiz');if(t&&t.scrollIntoView&&qi<QZ.length)t.scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'})});
         qbox.appendChild(nx);nx.focus();
       });
@@ -1144,9 +1356,16 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
     lf.addEventListener('submit',function(e){
       e.preventDefault();
       var n=$('#l-name').value.trim(),rg=$('#l-region').value,m=lm.value.trim(),err=$('#l-err');
-      if(!n||!rg||!m){err.textContent='عبّئ الاسم والمنطقة والرسالة أولاً.';err.hidden=false;return}
+      if(!n||!rg||!m){err.textContent=T('عبّئ الاسم والمنطقة والرسالة أولاً.');err.hidden=false;return}
       err.hidden=true;
-      $('#lc-name').textContent=n;$('#lc-region').textContent='، منطقة '+rg;$('#lc-msg').textContent=m;
+      $('#lc-name').textContent=n;$('#lc-region').textContent=LANG==='en'?', '+rg+' region':'، منطقة '+rg;$('#lc-msg').textContent=m;
+      var wl=$('#wall'),prev=$('.wcard.mine',wl);if(prev)prev.remove();
+      var wc=el('article','wcard mine');
+      wc.appendChild(el('div','wq','\u201C'));wc.appendChild(el('p',null,m));
+      var who=el('div','who'),av=el('span','av'),avi=el('i',null,n.charAt(0));avi.style.fontStyle='normal';av.appendChild(avi);
+      var wb=el('b',null,n),sm2=el('small','',T('رسالتك')),box=document.createElement('div');
+      box.appendChild(wb);box.appendChild(sm2);who.appendChild(av);who.appendChild(box);wc.appendChild(who);
+      wl.insertBefore(wc,wl.firstChild);
       var card=$('#lcard');card.hidden=false;$('#lempty').hidden=true;
       card.style.animation='none';void card.offsetWidth;card.style.animation='';
       if(card.scrollIntoView&&window.innerWidth<=900) card.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
@@ -1169,8 +1388,8 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
     t.addEventListener('click',function(){select(t)});
     t.addEventListener('keydown',function(e){
       var k=e.key,next=null;
-      if(k==='ArrowLeft') next=tabs[(i+1)%tabs.length];      /* RTL: left = next */
-      else if(k==='ArrowRight') next=tabs[(i-1+tabs.length)%tabs.length];
+      if(k==='ArrowLeft') next=tabs[(i+(LANG==='en'?-1:1)+tabs.length)%tabs.length];      /* RTL: left = next */
+      else if(k==='ArrowRight') next=tabs[(i+(LANG==='en'?1:-1)+tabs.length)%tabs.length];
       else if(k==='Home') next=tabs[0];
       else if(k==='End') next=tabs[tabs.length-1];
       if(next){e.preventDefault();select(next,true)}
@@ -1182,12 +1401,12 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
   var msgs=['لبّيك يا وطن. عهدٌ نجدّده كل يوم: دام عزّك ودام أهلك.','نعاهدك أن نبقى أوفياء، وأن نبني لك كما بنى الأوائل.','حفظ الله بلادنا وقيادتنا وشعبنا، ودام الوطن عزيزًا.','وطني، أنت الأمان وأنت الفخر، وعهدي لك لا يتغير.'];
   var count=0;
   try{count=parseInt(localStorage.getItem('watan-vow')||'0',10)||0}catch(e){}
-  function showCount(){cnt.textContent=count>0?'جدّدتَ العهد '+count+' مرة على هذا الجهاز':''}
+  function showCount(){cnt.textContent=count>0?(LANG==='en'?'You renewed the pledge '+count+' time'+(count>1?'s':'')+' on this device':'جدّدتَ العهد '+count+' مرة على هذا الجهاز'):''}
   showCount();
   btn.addEventListener('click',function(){
     count++;
     try{localStorage.setItem('watan-vow',String(count))}catch(e){}
-    msg.textContent=msgs[(count-1)%msgs.length];
+    lastVow=(count-1)%msgs.length;msg.textContent=T(msgs[lastVow]);
     showCount();
     if(reduce) return;
     var r=btn.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
@@ -1205,5 +1424,51 @@ footer .tiny{margin-top:12px;font-size:.88rem;opacity:.8}
       an.onfinish=(function(el){return function(){el.remove()}})(s);
     }
   });
+  /* language switch */
+  var lb=$('#lang-btn');
+  function walkTexts(fn){
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      var p=n.parentNode;
+      if(!p||p.nodeName==='SCRIPT'||p.nodeName==='STYLE') return NodeFilter.FILTER_REJECT;
+      if(p.closest&&p.closest('svg')) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+    var list=[];while(w.nextNode()) list.push(w.currentNode);
+    list.forEach(fn);
+  }
+  function applyLang(){
+    var en=LANG==='en';
+    swapped.forEach(function(x){x[0].nodeValue=x[1]});swapped=[];
+    attrSwapped.forEach(function(x){x[0].setAttribute(x[1],x[2])});attrSwapped=[];
+    root.setAttribute('lang',en?'en':'ar');
+    var mn=$('main');if(mn){mn.setAttribute('lang',en?'en':'ar');mn.setAttribute('dir',en?'ltr':'rtl')}
+    renderAge();renderDate();showFact();qRender();renderMap();showCount();
+    if(lastVow>=0) msg.textContent=T(msgs[lastVow]);
+    if(en){
+      walkTexts(function(n){
+        var t=n.nodeValue,tr=t.trim();
+        if(tr&&Object.prototype.hasOwnProperty.call(EN,tr)){
+          swapped.push([n,t]);
+          n.nodeValue=t.replace(tr,function(){return EN[tr]});
+        }
+      });
+      ['aria-label','placeholder','title'].forEach(function(at){
+        $$('['+at+']').forEach(function(e){
+          var v=e.getAttribute(at);
+          if(Object.prototype.hasOwnProperty.call(EN,v)){attrSwapped.push([e,at,v]);e.setAttribute(at,EN[v])}
+        });
+      });
+    }
+    document.title=en?'My Saudi Homeland':'وطني السعودية';
+    if(lb) lb.textContent=en?'عربي':'EN';
+  }
+  if(lb){
+    lb.addEventListener('click',function(){
+      LANG=LANG==='en'?'ar':'en';
+      try{localStorage.setItem('watan-lang',LANG)}catch(e){}
+      applyLang();
+    });
+  }
+  applyLang();
 })();
 </script>
